@@ -1,8 +1,10 @@
 # DA-Edit
 
-Inference code for DA-Edit on FLUX.1-dev. Given an image, a source prompt, and a target prompt, DA-Edit produces an edited image. SSP uses the source phrase to locate the edit and selects source or target image Q/K/V features by region. CSE injects a residual computed from the selected target and source phrase contexts.ouwu
+## [AAAI 2027] Source-Target Dual-Branch Attention Control for Inversion-Free Text-Guided Image Editing
 
 [![DA-Edit image editing examples](assets/figure1.png)](assets/figure1.pdf)
+
+Inference code for DA-Edit on FLUX.1-dev. Given an image, a source prompt, and a target prompt, DA-Edit produces an edited image. SSP uses the source phrase to locate the edit and selects source or target image Q/K/V features by region. CSE injects a residual computed from the selected target and source phrase contexts.
 
 ## Installation
 
