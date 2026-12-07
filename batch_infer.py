@@ -1,4 +1,5 @@
 """Generate DA-Edit results for a YAML list of edits."""
+
 import argparse
 from pathlib import Path
 
@@ -23,9 +24,10 @@ def plan(manifest, root, output_dir):
         for i, target in enumerate(targets):
             stem = image.stem if len(targets) == 1 else f"{image.stem}_{i}"
             output = output_dir / (stem + ".png")
-            if output.resolve() in outputs:
+            resolved_output = output.resolve()
+            if resolved_output in outputs:
                 raise ValueError(f"Duplicate output: {output}")
-            outputs.add(output.resolve())
+            outputs.add(resolved_output)
             jobs.append((image, row["source_prompt"], target, output, i))
     if inputs & outputs:
         raise ValueError("Choose an output directory separate from the input images.")

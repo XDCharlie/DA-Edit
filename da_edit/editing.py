@@ -1,7 +1,8 @@
 """DA-Edit inference on the FlowEdit sampling trajectory."""
 
-from difflib import SequenceMatcher
 import re
+from difflib import SequenceMatcher
+
 import cv2
 import numpy as np
 import torch
@@ -10,6 +11,7 @@ from diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion import (
     retrieve_timesteps,
 )
 from tqdm import tqdm
+
 from . import transformer_flux as attention
 
 _PROMPT_DIFF_STOPWORDS = {
@@ -128,6 +130,44 @@ def _mark_phrase_by_token_ids(
                 mask[i : i + phrase_len] = 1.0
 
 
+def _build_semantic_mask(pipe, prompt, phrases, device, max_sequence_length):
+    if isinstance(phrases, str):
+        phrases = [phrases]
+
+    tokenizer = getattr(pipe, "tokenizer_2", None) or getattr(pipe, "tokenizer", None)
+    semantic_mask = torch.zeros(max_sequence_length, dtype=torch.float32)
+    if tokenizer is None or not phrases:
+        return semantic_mask.unsqueeze(0).to(device), phrases or []
+
+    try:
+        text_inputs = tokenizer(
+            prompt,
+            padding="max_length",
+            max_length=max_sequence_length,
+            truncation=True,
+            return_offsets_mapping=True,
+            return_tensors="pt",
+        )
+        offsets = text_inputs["offset_mapping"][0].tolist()
+        for phrase in phrases:
+            _mark_phrase_by_offsets(semantic_mask, prompt, offsets, phrase)
+    except Exception:
+        text_inputs = tokenizer(
+            prompt,
+            padding="max_length",
+            max_length=max_sequence_length,
+            truncation=True,
+            return_tensors="pt",
+        )
+        input_ids = text_inputs["input_ids"][0]
+        for phrase in phrases:
+            _mark_phrase_by_token_ids(
+                semantic_mask, tokenizer, input_ids, phrase, max_sequence_length
+            )
+
+    return semantic_mask.unsqueeze(0).to(device), phrases
+
+
 def build_target_semantic_mask(
     pipe,
     src_prompt,
@@ -138,41 +178,9 @@ def build_target_semantic_mask(
 ):
     if target_phrases is None:
         target_phrases = infer_target_phrases(src_prompt, tar_prompt)
-    if isinstance(target_phrases, str):
-        target_phrases = [target_phrases]
-
-    tokenizer = getattr(pipe, "tokenizer_2", None) or getattr(pipe, "tokenizer", None)
-    semantic_mask = torch.zeros(max_sequence_length, dtype=torch.float32)
-    if tokenizer is None or not target_phrases:
-        return semantic_mask.unsqueeze(0).to(device), target_phrases or []
-
-    try:
-        text_inputs = tokenizer(
-            tar_prompt,
-            padding="max_length",
-            max_length=max_sequence_length,
-            truncation=True,
-            return_offsets_mapping=True,
-            return_tensors="pt",
-        )
-        offsets = text_inputs["offset_mapping"][0].tolist()
-        for phrase in target_phrases:
-            _mark_phrase_by_offsets(semantic_mask, tar_prompt, offsets, phrase)
-    except Exception:
-        text_inputs = tokenizer(
-            tar_prompt,
-            padding="max_length",
-            max_length=max_sequence_length,
-            truncation=True,
-            return_tensors="pt",
-        )
-        input_ids = text_inputs["input_ids"][0]
-        for phrase in target_phrases:
-            _mark_phrase_by_token_ids(
-                semantic_mask, tokenizer, input_ids, phrase, max_sequence_length
-            )
-
-    return semantic_mask.unsqueeze(0).to(device), target_phrases
+    return _build_semantic_mask(
+        pipe, tar_prompt, target_phrases, device, max_sequence_length
+    )
 
 
 def build_source_semantic_mask(
@@ -185,41 +193,9 @@ def build_source_semantic_mask(
 ):
     if source_phrases is None:
         source_phrases = infer_source_phrases(src_prompt, tar_prompt)
-    if isinstance(source_phrases, str):
-        source_phrases = [source_phrases]
-
-    tokenizer = getattr(pipe, "tokenizer_2", None) or getattr(pipe, "tokenizer", None)
-    semantic_mask = torch.zeros(max_sequence_length, dtype=torch.float32)
-    if tokenizer is None or not source_phrases:
-        return semantic_mask.unsqueeze(0).to(device), source_phrases or []
-
-    try:
-        text_inputs = tokenizer(
-            src_prompt,
-            padding="max_length",
-            max_length=max_sequence_length,
-            truncation=True,
-            return_offsets_mapping=True,
-            return_tensors="pt",
-        )
-        offsets = text_inputs["offset_mapping"][0].tolist()
-        for phrase in source_phrases:
-            _mark_phrase_by_offsets(semantic_mask, src_prompt, offsets, phrase)
-    except Exception:
-        text_inputs = tokenizer(
-            src_prompt,
-            padding="max_length",
-            max_length=max_sequence_length,
-            truncation=True,
-            return_tensors="pt",
-        )
-        input_ids = text_inputs["input_ids"][0]
-        for phrase in source_phrases:
-            _mark_phrase_by_token_ids(
-                semantic_mask, tokenizer, input_ids, phrase, max_sequence_length
-            )
-
-    return semantic_mask.unsqueeze(0).to(device), source_phrases
+    return _build_semantic_mask(
+        pipe, src_prompt, source_phrases, device, max_sequence_length
+    )
 
 
 def _dilate_binary_mask(mask_2d, radius):

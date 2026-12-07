@@ -75,8 +75,7 @@ source_semantic_heatmaps = {}
 
 
 class GlobalState:
-    i = 0
-    j = 0
+    target_layer_index = 0
 
 
 def reset_source_semantic_heatmaps():
@@ -87,8 +86,7 @@ def reset_flowedit_caches():
     source_qkv.clear()
     source_semantic_contexts.clear()
     source_semantic_heatmaps.clear()
-    GlobalState.i = 0
-    GlobalState.j = 0
+    GlobalState.target_layer_index = 0
 
 
 def get_source_semantic_heatmap():
@@ -303,7 +301,7 @@ class FluxAttnProcessor:
         attention_mask: Optional[torch.Tensor] = None,
         image_rotary_emb: Optional[torch.Tensor] = None,
     ) -> torch.Tensor:
-        current_layer_idx = GlobalState.j
+        current_layer_idx = GlobalState.target_layer_index
         query, key, value, encoder_query, encoder_key, encoder_value = (
             _get_qkv_projections(attn, hidden_states, encoder_hidden_states)
         )
@@ -318,7 +316,7 @@ class FluxAttnProcessor:
                 source_semantic_heatmaps.clear()
             current_layer_idx = len(source_qkv)
             source_qkv.append((query.detach(), key.detach(), value.detach()))
-            GlobalState.j = 0
+            GlobalState.target_layer_index = 0
         else:
             source_query, source_key, source_value = source_qkv[current_layer_idx]
             # Single-stream blocks prepend text tokens to the image tokens.
@@ -329,8 +327,8 @@ class FluxAttnProcessor:
             query = _fuse_image_features(query, source_query, mask, text_len)
             key = _fuse_image_features(key, source_key, mask, text_len)
             value = _fuse_image_features(value, source_value, mask, text_len)
-            GlobalState.j += 1
-            if GlobalState.j == len(source_qkv):
+            GlobalState.target_layer_index += 1
+            if GlobalState.target_layer_index == len(source_qkv):
                 source_qkv.clear()
 
         query = attn.norm_q(query)
@@ -364,7 +362,7 @@ class FluxAttnProcessor:
         hidden_states = _apply_semantic_text_residual(
             hidden_states, query, key, value, current_layer_idx
         )
-        hidden_states = hidden_states.flatten(2, 3)  # 1,4608,3072
+        hidden_states = hidden_states.flatten(2, 3)
         hidden_states = hidden_states.to(query.dtype)
 
         if encoder_hidden_states is not None:
@@ -968,13 +966,13 @@ class FluxTransformer2DModel(
 
     def forward(
         self,
-        hidden_states: torch.Tensor,  # 1,4096,64
-        encoder_hidden_states: torch.Tensor = None,  # 1,512,4096
-        pooled_projections: torch.Tensor = None,  # 1,768
-        timestep: torch.LongTensor = None,  # 1
-        img_ids: torch.Tensor = None,  # 4096,3
-        txt_ids: torch.Tensor = None,  # 512,3
-        guidance: torch.Tensor = None,  # 1
+        hidden_states: torch.Tensor,
+        encoder_hidden_states: torch.Tensor = None,
+        pooled_projections: torch.Tensor = None,
+        timestep: torch.LongTensor = None,
+        img_ids: torch.Tensor = None,
+        txt_ids: torch.Tensor = None,
+        guidance: torch.Tensor = None,
         joint_attention_kwargs: Optional[Dict[str, Any]] = None,
         controlnet_block_samples=None,
         controlnet_single_block_samples=None,
@@ -1051,7 +1049,7 @@ class FluxTransformer2DModel(
         global GLOBAL_TEXT_SEQ_LEN
         GLOBAL_TEXT_SEQ_LEN = encoder_hidden_states.shape[1]
 
-        hidden_states = self.x_embedder(hidden_states)  # 1,4096,64 -> 1,4096,3072
+        hidden_states = self.x_embedder(hidden_states)
 
         timestep = timestep.to(hidden_states.dtype) * 1000
         if guidance is not None:
@@ -1061,11 +1059,11 @@ class FluxTransformer2DModel(
             self.time_text_embed(timestep, pooled_projections)
             if guidance is None
             else self.time_text_embed(timestep, guidance, pooled_projections)
-        )  # 1,3072
+        )
 
         encoder_hidden_states = self.context_embedder(
             encoder_hidden_states
-        )  # 1,512,4096 -> 1,512,3072
+        )
 
         if txt_ids.ndim == 3:
             logger.warning(
@@ -1080,7 +1078,7 @@ class FluxTransformer2DModel(
             )
             img_ids = img_ids[0]
 
-        ids = torch.cat((txt_ids, img_ids), dim=0)  # 512+4096,3=4608,3
+        ids = torch.cat((txt_ids, img_ids), dim=0)
 
         if is_torch_npu_available():
             freqs_cos, freqs_sin = self.pos_embed(ids.cpu())
