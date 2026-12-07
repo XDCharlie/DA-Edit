@@ -1,0 +1,1405 @@
+- init_img: images_outputs/bear_1.png
+  source_prompt: "A large [brown bear] walking through a stream of water. The stream appears to be shallow, as the [bear] is able to walk through it without any difficulty."
+  target_prompts:
+    - "A large [black bear] walking through a stream of water. The stream appears to be shallow, as the [black bear] is able to walk through it without any difficulty."
+
+- init_img: images_outputs/bear_2.png
+  source_prompt: "A large [brown bear] walking through a stream of water. The stream appears to be shallow, as the [bear] is able to walk through it without any difficulty."
+  target_prompts:
+    - "A large [panda bear] walking through a stream of water. The stream appears to be shallow, as the [panda bear] is able to walk through it without any difficulty."
+
+- init_img: images_outputs/bear_3.png
+  source_prompt: "A large [brown bear] walking through a stream of water. The stream appears to be shallow, as the [bear] is able to walk through it without any difficulty."
+  target_prompts:
+    - "A large [polar bear] walking through a stream of water. The stream appears to be shallow, as the [polar bear] is able to walk through it without any difficulty."
+
+- init_img: images_outputs/bear_4.png
+  source_prompt: "A large [brown bear] walking through a stream of water. The stream appears to be shallow, as the [bear] is able to walk through it without any difficulty."
+  target_prompts:
+    - "A large [sculpture of a brown bear] walking through a stream of water. The stream appears to be shallow, as the [sculpture of the bear] is able to walk through it without any difficulty."
+
+- init_img: images_outputs/bear_grass_1.png
+  source_prompt: "A large [brown bear] walking through a grassy field."
+  target_prompts:
+    - "A large [black bear] walking through a grassy field."
+
+- init_img: images_outputs/bear_grass_2.png
+  source_prompt: "A large [brown bear] walking through a grassy field."
+  target_prompts:
+    - "A large [panda bear] walking through a grassy field."
+
+- init_img: images_outputs/bear_grass_3.png
+  source_prompt: "A large [brown bear] walking through a grassy field."
+  target_prompts:
+    - "A large [polar bear] walking through a grassy field."
+
+- init_img: images_outputs/bear_grass_4.png
+  source_prompt: "A large [brown bear] walking through a grassy field."
+  target_prompts:
+    - "A large [sculpture of a brown bear] walking through a grassy field."
+
+- init_img: images_outputs/bear_grass_5.png
+  source_prompt: "A large [brown bear] walking through a grassy field."
+  target_prompts:
+    - "A large [lion] walking through a grassy field."
+
+- init_img: images_outputs/bear_grass_6.png
+  source_prompt: "A large [brown bear] walking through a grassy field."
+  target_prompts:
+    - "A large [tiger] walking through a grassy field."
+
+- init_img: images_outputs/beer_glass_1.png
+  source_prompt: "A wine glass filled with [beer]."
+  target_prompts:
+    - "A wine glass filled with a [vibrant red cocktail], [garnished with an orange wedge]."
+
+- init_img: images_outputs/bikes_1.png
+  source_prompt: "A [bicycle] parked on the sidewalk in front of a red brick building. The [bicycle] is positioned close to the door of the building, making it easily accessible for the owner. The building has a red brick exterior, giving it a distinctive appearance."
+  target_prompts:
+    - "A [motorcycle] parked on the sidewalk in front of a red brick building. The [motorcycle] is positioned close to the door of the building, making it easily accessible for the owner. The building has a red brick exterior, giving it a distinctive appearance."
+
+- init_img: images_outputs/bikes_2.png
+  source_prompt: "A [bicycle] parked on the sidewalk in front of a red brick building. The [bicycle] is positioned close to the door of the building, making it easily accessible for the owner. The building has a red brick exterior, giving it a distinctive appearance."
+  target_prompts:
+    - "A [scooter] parked on the sidewalk in front of a red brick building. The [scooter] is positioned close to the door of the building, making it easily accessible for the owner. The building has a red brick exterior, giving it a distinctive appearance."
+
+- init_img: images_outputs/bikes_3.png
+  source_prompt: "A [bicycle] parked on the sidewalk in front of a red brick building. The [bicycle] is positioned close to the door of the building, making it easily accessible for the owner. The building has a red brick exterior, giving it a distinctive appearance."
+  target_prompts:
+    - "A [harley davidson motorcycle] parked on the sidewalk in front of a red brick building. The [harley davidson motorcycle] is positioned close to the door of the building, making it easily accessible for the owner. The building has a red brick exterior, giving it a distinctive appearance."
+
+- init_img: images_outputs/bikes_4.png
+  source_prompt: "A [bicycle] parked on the sidewalk in front of a red brick building. The [bicycle] is positioned close to the door of the building, making it easily accessible for the owner. The building has a red brick exterior, giving it a distinctive appearance."
+  target_prompts:
+    - "A [vespa scooter] parked on the sidewalk in front of a red brick building. The [vespa scooter] is positioned close to the door of the building, making it easily accessible for the owner. The building has a red brick exterior, giving it a distinctive appearance."
+
+- init_img: images_outputs/bikes_5.png
+  source_prompt: "A [bicycle] parked on the sidewalk in front of a red brick building. The bicycle is positioned close to the door of the building, making it easily accessible for the owner. The building has a red brick exterior, giving it a distinctive appearance."
+  target_prompts:
+    - "A [green bicycle] parked on the sidewalk in front of a red brick building. The bicycle is positioned close to the door of the building, making it easily accessible for the owner. The building has a red brick exterior, giving it a distinctive appearance."
+
+- init_img: images_outputs/bikes_6.png
+  source_prompt: "A [bicycle] parked on the sidewalk in front of a red brick building. The bicycle is positioned close to the door of the building, making it easily accessible for the owner. The building has a red brick exterior, giving it a distinctive appearance."
+  target_prompts:
+    - "A [yellow bicycle] parked on the sidewalk in front of a red brick building. The bicycle is positioned close to the door of the building, making it easily accessible for the owner. The building has a red brick exterior, giving it a distinctive appearance."
+
+- init_img: images_outputs/boat_silhouette_1.png
+  source_prompt: "A serene scene of a lake with a [silhouette of a sailboat] floating on the water. The [silhouette of the boat] is positioned in the middle of the lake, slightly to the left. The sun is setting in the background, casting a warm glow over the scene."
+  target_prompts:
+    - "A serene scene of a lake with a [sailboat] floating on the water. The sailboat has [white sails] and [red hull]. The boat is positioned in the middle of the lake, slightly to the left. The sun is setting in the background, casting a warm glow over the scene."
+
+- init_img: images_outputs/boat_silhouette_2.png
+  source_prompt: "A serene scene of a lake with a silhouette of a [sailboat] floating on the water. The silhouette of the [boat] is positioned in the middle of the lake, slightly to the left. The sun is setting in the background, casting a warm glow over the scene."
+  target_prompts:
+    - "A serene scene of a lake with a silhouette of a [paper boat] floating on the water. The silhouette of the [paper boat] is positioned in the middle of the lake, slightly to the left. The sun is setting in the background, casting a warm glow over the scene."
+
+- init_img: images_outputs/brown_owl_1.png
+  source_prompt: "A small, [brown owl] standing on a patch of grass."
+  target_prompts:
+    - "A small, [white owl] standing on a patch of grass."
+
+- init_img: images_outputs/brown_owl_2.png
+  source_prompt: "A small, [brown owl] standing on a patch of grass."
+  target_prompts:
+    - "A small [glass sculpture of a brown owl] standing on a patch of grass."
+
+- init_img: images_outputs/brown_owl_3.png
+  source_prompt: "A small, [brown owl] standing on a patch of grass."
+  target_prompts:
+    - "A small [origami owl] standing on a patch of grass."
+
+- init_img: images_outputs/brown_owl_4.png
+  source_prompt: "A small, [brown owl] standing on a patch of grass."
+  target_prompts:
+    - "A [pigeon] standing on a patch of grass."
+
+- init_img: images_outputs/bus_1.png
+  source_prompt: "A [yellow van] parked in front of a house, outside a garage. The [van] is of a classic model. The house has a brown exterior, and there is a tree nearby. There is a spare tire hanged between the headlights of the van."
+  target_prompts:
+    - "A [SUV] parked in front of a house, outside a garage. The [SUV] is of a modern model, possibly electric. The house has a brown exterior, and there is a tree nearby."
+
+- init_img: images_outputs/bus_2.png
+  source_prompt: "A yellow van parked in front of a house, outside a garage. The van is of a classic model. The house has a brown exterior, and there is a tree nearby. There is a [spare tire] hanged between the headlights of the van."
+  target_prompts:
+    - "A yellow van parked in front of a house, outside a garage. The van is of a classic model. The house has a brown exterior, and there is a tree nearby. There is a [big Volkswagen logo] hanged between the headlights of the van."
+
+- init_img: images_outputs/bus_3.png
+  source_prompt: "A [yellow van] parked in front of a house, outside a garage. The van is of a classic model. The house has a brown exterior, and there is a tree nearby. There is a spare tire hanged between the headlights of the van."
+  target_prompts:
+    - "A [pink van] parked in front of a house, outside a garage. The van is of a classic model. The house has a brown exterior, and there is a tree nearby. There is a spare tire hanged between the headlights of the van."
+
+- init_img: images_outputs/bus_4.png
+  source_prompt: "A [yellow van] parked in front of a house, outside a garage. The [van] is of a classic model. The house has a brown exterior, and there is a tree nearby. There is a spare tire hanged between the headlights of the van."
+  target_prompts:
+    - "A [military jeep] parked in front of a house, outside a garage. The [military jeep] is of a classic model. The house has a brown exterior, and there is a tree nearby."
+
+- init_img: images_outputs/butterflies_1.png
+  source_prompt: "A vibrant orange flower with two [black and white butterflies] perched on it. The butterflies are positioned on opposite sides of the flower, with one butterfly on the left side and the other on the right side. The butterflies appear to be resting or possibly feeding on the flower, creating a captivating scene."
+  target_prompts:
+    - "A vibrant orange flower with two [yellow butterflies] perched on it. The butterflies are positioned on opposite sides of the flower, with one butterfly on the left side and the other on the right side. The butterflies appear to be resting or possibly feeding on the flower, creating a captivating scene."
+
+- init_img: images_outputs/butterfly_1.png
+  source_prompt: "A beautiful purple flower with a [white and black butterfly] perched on top of it. The butterfly is positioned towards the left side of the flower."
+  target_prompts:
+    - "A beautiful purple flower with an [orange butterfly] perched on top of it. The butterfly is positioned towards the left side of the flower."
+
+- init_img: images_outputs/butterfly_2.png
+  source_prompt: "A beautiful [purple flower] with a white and black butterfly perched on top of it. The butterfly is positioned towards the left side of the flower."
+  target_prompts:
+    - "A beautiful [red flower] with a white and black butterfly perched on top of it. The butterfly is positioned towards the left side of the flower."
+
+- init_img: images_outputs/butterfly_3.png
+  source_prompt: "A beautiful purple flower with a [white and black butterfly] perched on top of it. The [butterfly] is positioned towards the left side of the flower."
+  target_prompts:
+    - "A beautiful purple flower with a [hummingbird] perched on top of it. The [hummingbird] is positioned towards the left side of the flower."
+
+- init_img: images_outputs/cake_1.png
+  source_prompt: "A three-layer cake with white frosting, placed on a wooden table. The cake is adorned with a variety of [fruits]. The cake is presented on a white plate."
+  target_prompts:
+    - "A three-layer cake with white frosting, placed on a wooden table. The cake is adorned with a variety of [berries]. The cake is presented on a white plate."
+
+- init_img: images_outputs/cake_2.png
+  source_prompt: "A three-layer cake with [white frosting], placed on a wooden table. The cake is adorned with a variety of [fruits]. The cake is presented on a white plate."
+  target_prompts:
+    - "A three-layer cake with [chocolate frosting], placed on a wooden table. The cake is adorned with a variety of [berries]. The cake is presented on a white plate."
+
+- init_img: images_outputs/cake_3.png
+  source_prompt: "A three-layer [cake] with white frosting, placed on a wooden table. The cake is adorned with [a variety of fruits]. The cake is presented on a white plate."
+  target_prompts:
+    - "A three-layer [wedding cake] with white frosting, placed on a wooden table. The cake is adorned with [nothing]. The cake is presented on a white plate."
+
+- init_img: images_outputs/cake_4.png
+  source_prompt: "A three-layer [cake] with white frosting, placed on a wooden table. The cake is adorned with a variety of [fruits]. The cake is presented on a white plate."
+  target_prompts:
+    - "A three-layer [wedding cake] with white frosting, placed on a wooden table. The cake is adorned with a variety of [strawberries]. The cake is presented on a white plate."
+
+- init_img: images_outputs/cake_red_blueberries_1.png
+  source_prompt: "A slice of [red velvet cake] with white frosting, topped with blueberries."
+  target_prompts:
+    - "A slice of [chocolate cake] with white frosting, topped with blueberries."
+
+- init_img: images_outputs/cake_red_blueberries_2.png
+  source_prompt: "A slice of red velvet cake with white frosting, topped with [blueberries]."
+  target_prompts:
+    - "A slice of red velvet cake with white frosting, topped with [raspberries]."
+
+- init_img: images_outputs/castle_1.png
+  source_prompt: "A majestic [castle] with a tall, pointed roof, situated on a hillside. The sky above the [castle] is filled with clouds, creating a dramatic atmosphere. There are several windows on the [castle], with some located on the lower levels and others on the upper levels."
+  target_prompts:
+    - "A majestic [castle made out of lego bricks] with a tall, pointed roof, situated on a hillside. The sky above the [lego castle] is filled with clouds, creating a dramatic atmosphere. There are several windows on the [lego castle], with some located on the lower levels and others on the upper levels."
+
+- init_img: images_outputs/cat_and_dog_1.png
+  source_prompt: "A [dog] and a [cat] sitting together on a sidewalk. The [dog] is positioned on the left side of the scene, while the [cat] is on the right side. Both animals appear to be relaxed and enjoying each other's company."
+  target_prompts:
+    - "[A dog and a cat made out of lego] sitting together on a sidewalk. The [lego dog] is positioned on the left side of the scene, while the [lego cat] is on the right side. Both animals appear to be relaxed and enjoying each other's company."
+
+- init_img: images_outputs/cat_and_dog_2.png
+  source_prompt: "A [dog] and a [cat] sitting together on a sidewalk. The [dog] is positioned on the left side of the scene, while the [cat] is on the right side. Both animals appear to be relaxed and enjoying each other's company."
+  target_prompts:
+    - "A [bronze sculpture of a dog and a cat] sitting together on a sidewalk. The [bronze dog sculpture] is positioned on the left side of the scene, while the [bronze cat sculpture] is on the right side. Both animals appear to be relaxed and enjoying each other's company."
+
+- init_img: images_outputs/cat_and_dog2_1.png
+  source_prompt: "A [gray cat] and a [brown dog] on a floor, some distance between them. The [dog] is laying on the floor, while the [cat] is sitting. The [cat] is positioned on the left side of the scene, while the [dog] is on the right side. Both pets looking at the camera."
+  target_prompts:
+    - "A [tiger] and a [brown dog] on a floor, some distance between them. The [dog] is laying on the floor, while the [tiger] is sitting. The [tiger] is positioned on the left side of the scene, while the [dog] is on the right side. Both animals looking at the camera."
+
+- init_img: images_outputs/cat_and_dog2_2.png
+  source_prompt: "A [gray cat] and a brown [dog] on a floor, some distance between them. The [dog] is laying on the floor, while the [cat] is sitting. The [cat] is positioned on the left side of the scene, while the [dog] is on the right side. Both pets looking at the camera."
+  target_prompts:
+    - "A [raccoon] and a [brown dog] on a floor, some distance between them. The [dog] is laying on the floor, while the [raccoon] is sitting. The [raccoon] is positioned on the left side of the scene, while the [dog] is on the right side. Both animals looking at the camera."
+
+- init_img: images_outputs/cat_and_dog2_3.png
+  source_prompt: "A [gray cat] and a [brown dog] on a floor, some distance between them. The [dog] is laying on the floor, while the [cat] is sitting. The [cat] is positioned on the left side of the scene, while the [dog] is on the right side. Both pets looking at the camera."
+  target_prompts:
+    - "A [koala] and a [brown dog] on a floor, some distance between them. The [dog] is laying on the floor, while the [koala] is sitting. The [koala] is positioned on the left side of the scene, while the [dog] is on the right side. Both animals looking at the camera."
+
+- init_img: images_outputs/cat_and_dog2_4.png
+  source_prompt: "A [gray cat] and a [brown dog] on a floor, some distance between them. The [dog] is laying on the floor, while the [cat] is sitting. The [cat] is positioned on the left side of the scene, while the [dog] is on the right side. Both pets looking at the camera."
+  target_prompts:
+    - "A [red panda] and a [brown dog] on a floor, some distance between them. The [dog] is laying on the floor, while the [red panda] is sitting. The [red panda] is positioned on the left side of the scene, while the [dog] is on the right side. Both animals looking at the camera."
+
+- init_img: images_outputs/cat_and_dog2_5.png
+  source_prompt: "A [gray cat] and a [brown dog] on a floor, some distance between them. The [dog] is laying on the floor, while the [cat] is sitting. The [cat] is positioned on the left side of the scene, while the [dog] is on the right side. Both pets looking at the camera."
+  target_prompts:
+    - "A [tiger] and a [brown bear] on a floor, some distance between them. The [bear] is laying on the floor, while the [tiger] is sitting. The [tiger] is positioned on the left side of the scene, while the [bear] is on the right side. Both animals looking at the camera."
+
+- init_img: images_outputs/cat_and_dog2_6.png
+  source_prompt: "A [gray cat] and a [brown dog] on a floor, some distance between them. The [dog] is laying on the floor, while the [cat] is sitting. The [cat] is positioned on the left side of the scene, while the [dog] is on the right side. Both pets looking at the camera."
+  target_prompts:
+    - "A [lion] and a [brown bear] on a floor, some distance between them. The [bear] is laying on the floor, while the [lion] is sitting. The [lion] is positioned on the left side of the scene, while the [bear] is on the right side. Both animals looking at the camera."
+
+- init_img: images_outputs/cat_crown_1.png
+  source_prompt: "A gray cat sitting on a black cloth, wearing a [crown]. The crown is placed on the cat's head."
+  target_prompts:
+    - "A gray cat sitting on a black cloth, wearing a [top hat]. The top hat is placed on the cat's head."
+
+- init_img: images_outputs/cat_crown_2.png
+  source_prompt: "A [gray cat] sitting on a black cloth, wearing a [crown]. The [crown] is placed on the [cat's] head."
+  target_prompts:
+    - "A [lion] sitting on a black cloth, wearing a [top hat]. The [top hat] is placed on the [lion's] head."
+
+- init_img: images_outputs/cat_crown_3.png
+  source_prompt: "A [gray cat] sitting on a black cloth, wearing a [crown]. The [crown] is placed on the [cat's] head."
+  target_prompts:
+    - "A [rabbit] sitting on a black cloth, wearing a [top hat]. The [top hat] is placed on the [rabbit's] head."
+
+- init_img: images_outputs/cat_1.png
+  source_prompt: "A small [fluffy kitten] sitting in a grassy field. The [kitten] is positioned in the center of the scene, surrounded by a field. The [kitten] appears to be looking at something in the field."
+  target_prompts:
+    - "A small [puppy] sitting in a grassy field. The [puppy] is positioned in the center of the scene, surrounded by a field. The [puppy] appears to be looking at something in the field."
+
+- init_img: images_outputs/cat_2.png
+  source_prompt: "A small [fluffy kitten] sitting in a grassy field. The [kitten] is positioned in the center of the scene, surrounded by a field. The [kitten] appears to be looking at something in the field."
+  target_prompts:
+    - "A small [lion cub] sitting in a grassy field. The [lion cub] is positioned in the center of the scene, surrounded by a field. The [lion cub] appears to be looking at something in the field."
+
+- init_img: images_outputs/cat_3.png
+  source_prompt: "A small [fluffy kitten] sitting in a grassy field. The [kitten] is positioned in the center of the scene, surrounded by a field. The [kitten] appears to be looking at something in the field."
+  target_prompts:
+    - "A small [tiger cub] sitting in a grassy field. The [tiger cub] is positioned in the center of the scene, surrounded by a field. The [tiger cub] appears to be looking at something in the field."
+
+- init_img: images_outputs/cat_4.png
+  source_prompt: "A small [fluffy kitten] sitting in a grassy field. The [kitten] is positioned in the center of the scene, surrounded by a field. The [kitten] appears to be looking at something in the field."
+  target_prompts:
+    - "A small [bear cub] sitting in a grassy field. The [bear cub] is positioned in the center of the scene, surrounded by a field. The [bear cub] appears to be looking at something in the field."
+
+- init_img: images_outputs/cat_5.png
+  source_prompt: "A small fluffy [kitten] sitting in a grassy field. The [kitten] is positioned in the center of the scene, surrounded by a field. The [kitten] appears to be looking at something in the field."
+  target_prompts:
+    - "A small fluffy [fox] sitting in a grassy field. The [fox] is positioned in the center of the scene, surrounded by a field. The [fox] appears to be looking at something in the field."
+
+- init_img: images_outputs/cat_6.png
+  source_prompt: "A small fluffy [kitten] sitting in a grassy field. The [kitten] is positioned in the center of the scene, surrounded by a field. The [kitten] appears to be looking at something in the field."
+  target_prompts:
+    - "A small fluffy [poodle puppy] sitting in a grassy field. The [poodle puppy] is positioned in the center of the scene, surrounded by a field. The [poodle puppy] appears to be looking at something in the field."
+
+- init_img: images_outputs/cat_7.png
+  source_prompt: "A small [fluffy kitten] sitting in a grassy field. The [kitten] is positioned in the center of the scene, surrounded by a field. The [kitten] appears to be looking at something in the field."
+  target_prompts:
+    - "A small [wooden sculpture of a kitten] sitting in a grassy field. The [wooden sculpture of a kitten] is positioned in the center of the scene, surrounded by a field. The [wooden sculpture of a kitten] appears to be looking at something in the field."
+
+- init_img: images_outputs/cat_dog_car_1.png
+  source_prompt: "A blue-gray Audi car parked in a grassy area. A [white dog] sitting on the grass, next to the car. A [cat] laying on the hood of the car."
+  target_prompts:
+    - "A blue-gray Audi car parked in a grassy area. A [Husky dog] sitting on the grass, next to the car. A [tiger] laying on the hood of the car."
+
+- init_img: images_outputs/cat_dog_car_2.png
+  source_prompt: "A blue-gray Audi car parked in a grassy area. A [white dog] sitting on the grass, next to the car. A [cat] laying on the hood of the car."
+  target_prompts:
+    - "A blue-gray Audi car parked in a grassy area. A [Husky dog] sitting on the grass, next to the car. A [lion] laying on the hood of the car."
+
+- init_img: images_outputs/cat_dog_car_3.png
+  source_prompt: "A blue-gray Audi car parked in a grassy area. A [white dog] sitting on the grass, next to the car. A [cat] laying on the hood of the car."
+  target_prompts:
+    - "A blue-gray Audi car parked in a grassy area. A [gray wolf] sitting on the grass, next to the car. A [tiger] laying on the hood of the car."
+
+- init_img: images_outputs/cat_dog_car_4.png
+  source_prompt: "A blue-gray Audi car parked in a grassy area. A [white dog] sitting on the grass, next to the car. A [cat] laying on the hood of the car."
+  target_prompts:
+    - "A blue-gray Audi car parked in a grassy area. A [gray wolf] sitting on the grass, next to the car. A [lion] laying on the hood of the car."
+
+- init_img: images_outputs/cat_dog_car_5.png
+  source_prompt: "A blue-gray Audi car parked in a grassy area. A [white dog] sitting on the grass, next to the car. A [cat] laying on the hood of the car."
+  target_prompts:
+    - "A blue-gray Audi car parked in a grassy area. A [Dalmatian dog] sitting on the grass, next to the car. A [tiger] laying on the hood of the car."
+
+- init_img: images_outputs/cat_dog_car_6.png
+  source_prompt: "A blue-gray Audi car parked in a grassy area. A [white dog] sitting on the grass, next to the car. A [cat] laying on the hood of the car."
+  target_prompts:
+    - "A blue-gray Audi car parked in a grassy area. A [Dalmatian dog] sitting on the grass, next to the car. A [lion] laying on the hood of the car."
+
+- init_img: images_outputs/cat_dog_car_7.png
+  source_prompt: "A blue-gray Audi car parked in a grassy area. A [white dog] sitting on the grass, next to the car. A [cat] laying on the hood of the car."
+  target_prompts:
+    - "A blue-gray Audi car parked in a grassy area. A [Dalmatian dog] sitting on the grass, next to the car."
+
+- init_img: images_outputs/cat_dog_car_8.png
+  source_prompt: "A blue-gray Audi car parked in a grassy area. A [white dog] sitting on the grass, next to the car. A [cat] laying on the hood of the car."
+  target_prompts:
+    - "A blue-gray Audi car parked in a grassy area. A [Husky dog] sitting on the grass, next to the car."
+
+- init_img: images_outputs/cat_dog_car_9.png
+  source_prompt: "A blue-gray Audi car parked in a grassy area. A [white dog] sitting on the grass, next to the car. A [cat] laying on the hood of the car."
+  target_prompts:
+    - "A blue-gray Audi car parked in a grassy area."
+
+- init_img: images_outputs/cat_dog_car_10.png
+  source_prompt: "A blue-gray Audi car parked in a grassy area. A [white dog] sitting on the grass, next to the car. A [cat] laying on the hood of the car."
+  target_prompts:
+    - "A [wolf] sitting on the grass, next to the car."
+
+- init_img: images_outputs/cat_ginger_1.png
+  source_prompt: "An [orange and white cat] sitting."
+  target_prompts:
+    - "A [silver cat sculpture] sitting."
+
+- init_img: images_outputs/cat_ginger_2.png
+  source_prompt: "An [orange and white cat] sitting."
+  target_prompts:
+    - "A [tiger] sitting."
+
+- init_img: images_outputs/cat_stone_1.png
+  source_prompt: "A small [gray kitten] sitting on a stone ledge. The ledge is located near a wall, and there is a cement block nearby."
+  target_prompts:
+    - "A small [black kitten] sitting on a stone ledge. The ledge is located near a wall, and there is a cement block nearby."
+
+- init_img: images_outputs/cat_stone_2.png
+  source_prompt: "A small [gray kitten] sitting on a stone ledge. The ledge is located near a wall, and there is a cement block nearby."
+  target_prompts:
+    - "A small [puppy] sitting on a stone ledge. The ledge is located near a wall, and there is a cement block nearby."
+
+- init_img: images_outputs/cat_stone_3.png
+  source_prompt: "A small [gray kitten] sitting on a stone ledge. The ledge is located near a wall, and there is a cement block nearby."
+  target_prompts:
+    - "A small [sculpture of a kitten] sitting on a stone ledge. The ledge is located near a wall, and there is a cement block nearby."
+
+- init_img: images_outputs/cat_stone_4.png
+  source_prompt: "A small [gray kitten] sitting on a stone ledge. The ledge is located near a wall, and there is a cement block nearby."
+  target_prompts:
+    - "A small [tiger] sitting on a stone ledge. The ledge is located near a wall, and there is a cement block nearby."
+
+- init_img: images_outputs/cat_stone_5.png
+  source_prompt: "A small [gray kitten] sitting on a stone ledge. The ledge is located near a wall, and there is a cement block nearby."
+  target_prompts:
+    - "A small [lion] sitting on a stone ledge. The ledge is located near a wall, and there is a cement block nearby."
+
+- init_img: images_outputs/cat_stone_6.png
+  source_prompt: "A small [gray kitten] sitting on a stone ledge. The ledge is located near a wall, and there is a cement block nearby."
+  target_prompts:
+    - "A small [pig] sitting on a stone ledge. The ledge is located near a wall, and there is a cement block nearby."
+
+- init_img: images_outputs/clown_fish_1.png
+  source_prompt: "A vibrant underwater scene with a [clownfish] swimming among various coral reefs. The [clownfish] is positioned towards the left side of the image, surrounded by a diverse array of coral and sea plants."
+  target_prompts:
+    - "A vibrant underwater scene with a [goldfish] swimming among various coral reefs. The [goldfish] is positioned towards the left side of the image, surrounded by a diverse array of coral and sea plants."
+
+- init_img: images_outputs/clown_fish_2.png
+  source_prompt: "A vibrant underwater scene with a [clownfish] swimming among various coral reefs. The [clownfish] is positioned towards the left side of the image, surrounded by a diverse array of coral and sea plants."
+  target_prompts:
+    - "A vibrant underwater scene with a [small sea turtle] swimming among various coral reefs. The [small sea turtle] is positioned towards the left side of the image, surrounded by a diverse array of coral and sea plants."
+
+- init_img: images_outputs/clown_fish_3.png
+  source_prompt: "A vibrant underwater scene with a [clownfish] swimming among various coral reefs. The [clownfish] is positioned towards the left side of the image, surrounded by a diverse array of coral and sea plants."
+  target_prompts:
+    - "A vibrant underwater scene with a [shark] swimming among various coral reefs. The [shark] is positioned towards the left side of the image, surrounded by a diverse array of coral and sea plants."
+
+- init_img: images_outputs/clown_fish_4.png
+  source_prompt: "A vibrant underwater scene with a [clownfish] swimming among various coral reefs. The [clownfish] is positioned towards the left side of the image, surrounded by a diverse array of coral and sea plants."
+  target_prompts:
+    - "A vibrant underwater scene with a [seahorse] swimming among various coral reefs. The [seahorse] is positioned towards the left side of the image, surrounded by a diverse array of coral and sea plants."
+
+- init_img: images_outputs/coconut_out_1.png
+  source_prompt: "The image features a [coconut shell] filled with water, creating a unique and artistic scene. The water in the [coconut shell] is splashing, adding to the visual appeal. The [coconut shell] is placed on a table, next to an apple."
+  target_prompts:
+    - "The image features a [human head] filled with water, creating a unique and artistic scene. The water in the [human head] is splashing, adding to the visual appeal. The [human head] is placed on a table, next to an apple."
+
+- init_img: images_outputs/coconut_out_2.png
+  source_prompt: "The image features a [coconut shell] filled with water, creating a unique and artistic scene. The water in the [coconut shell] is splashing, adding to the visual appeal. The [coconut shell] is placed on a table, next to an apple."
+  target_prompts:
+    - "The image features a [baseball] filled with water, creating a unique and artistic scene. The water in the [baseball] is splashing, adding to the visual appeal. The [baseball] is placed on a table, next to an apple."
+
+- init_img: images_outputs/coconut_out_3.png
+  source_prompt: "The image features a [coconut shell] filled with water, creating a unique and artistic scene. The water in the [coconut shell] is splashing, adding to the visual appeal. The [coconut shell] is placed on a table, next to an apple."
+  target_prompts:
+    - "The image features a [giant cup] filled with water, creating a unique and artistic scene. The water in the [giant cup] is splashing, adding to the visual appeal. The [giant cup] is placed on a table, next to an apple."
+
+- init_img: images_outputs/corgi_1.png
+  source_prompt: "A brown and white [dog] sitting on a dirt ground near a body of water. The [dog] appears to be enjoying the outdoors, possibly in a park. The [dog] is wearing a red collar. In the background, there are a few trees, providing a natural setting for the [dog's] outdoor adventure."
+  target_prompts:
+    - "A brown and white [dog made out of lego bricks] sitting on a dirt ground near a body of water. The [lego dog] appears to be enjoying the outdoors, possibly in a park. The [lego dog] is wearing a red collar. In the background, there are a few trees, providing a natural setting for the [lego dog's] outdoor adventure."
+
+- init_img: images_outputs/corgi_2.png
+  source_prompt: "A [brown and white dog] sitting on a dirt ground near a body of water. The [dog] appears to be enjoying the outdoors, possibly in a park. The [dog] is wearing a red collar. In the background, there are a few trees, providing a natural setting for the [dog's] outdoor adventure."
+  target_prompts:
+    - "A [wooden sculpture of a brown and white dog] made sitting on a dirt ground near a body of water. The [wooden sculpture of a dog] appears to be enjoying the outdoors, possibly in a park. In the background, there are a few trees, providing a natural setting for [the wooden sculpture's] outdoor adventure."
+
+- init_img: images_outputs/corgi_3.png
+  source_prompt: "A [brown and white dog] sitting on a dirt ground near a body of water. The [dog] appears to be enjoying the outdoors, possibly in a park. The [dog] is wearing a red collar. In the background, there are a few trees, providing a natural setting for the [dog's] outdoor adventure."
+  target_prompts:
+    - "A [red fox] sitting on a dirt ground near a body of water. The [fox] appears to be enjoying the outdoors, possibly in a park. The [fox] is wearing a red collar. In the background, there are a few trees, providing a natural setting for the [fox's] outdoor adventure."
+
+- init_img: images_outputs/cupcake_1.png
+  source_prompt: "A small [chocolate cupcake] with light brown whipped cream on top."
+  target_prompts:
+    - "A small [vanilla cupcake] with whipped cream on top."
+
+- init_img: images_outputs/cupcake_2.png
+  source_prompt: "A small [chocolate cupcake] with light brown whipped cream on top."
+  target_prompts:
+    - "A small [red velvet cupcake] with whipped cream on top."
+
+- init_img: images_outputs/dalmatian_1.png
+  source_prompt: "A [Dalmatian dog] sitting on a white background. The dog is wearing a bandana, which adds a touch of color to the scene. The dog is [looking up], possibly at something interesting or engaging, with its mouth open."
+  target_prompts:
+    - "A Dalmatian dog sitting on a white background. The dog is wearing a bandana, which adds a touch of color to the scene. The dog is [looking to the camera]."
+
+- init_img: images_outputs/dalmatian_2.png
+  source_prompt: "A [Dalmatian dog] sitting on a white background. The [dog] is wearing a bandana, which adds a touch of color to the scene. The [dog] is [looking up], possibly at something interesting or engaging, with its mouth open."
+  target_prompts:
+    - "A [cheetah] sitting on a white background. The [cheetah] is wearing a bandana, which adds a touch of color to the scene. The [cheetah] is [looking to the camera]."
+
+- init_img: images_outputs/dalmatian_3.png
+  source_prompt: "A [Dalmatian dog] sitting on a white background. The [dog] is wearing a bandana, which adds a touch of color to the scene. The [dog] is [looking up], possibly at something interesting or engaging, with its mouth open."
+  target_prompts:
+    - "A [crochet Dalmatian dog] sitting on a white background. The [crochet dog] is wearing a bandana, which adds a touch of color to the scene. The [crochet dog] is [looking to the camera]."
+
+- init_img: images_outputs/deer_silhouette_1.png
+  source_prompt: "A silhouette of a [deer] standing on a grassy bank near a lake. The scene is set during sunset, with the sun casting a warm glow over it."
+  target_prompts:
+    - "A silhouette of a [male deer with beautiful antlers] standing on a grassy bank near a lake. The scene is set during sunset, with the sun casting a warm glow over it."
+
+- init_img: images_outputs/dog_1.png
+  source_prompt: "A small black and brown [dog sitting] on a lush green field."
+  target_prompts:
+    - "A small black and brown [dog standing] on a lush green field."
+
+- init_img: images_outputs/dog_2.png
+  source_prompt: "A small black and brown [dog] sitting on a lush green field."
+  target_prompts:
+    - "A small black and brown [dog puppet] sitting on a lush green field."
+
+- init_img: images_outputs/dog_3.png
+  source_prompt: "A small black and brown [dog] sitting on a lush green field."
+  target_prompts:
+    - "A small black and brown [crochet dog] sitting on a lush green field."
+
+- init_img: images_outputs/dog_4.png
+  source_prompt: "A small black and brown [dog] sitting on a lush green field."
+  target_prompts:
+    - "A small black and brown [sculpture of a dog] sitting on a lush green field."
+
+- init_img: images_outputs/dog_5.png
+  source_prompt: "A small black and brown [dog] sitting on a lush green field."
+  target_prompts:
+    - "A small black and brown [dog made out of lego bricks] sitting on a lush green field."
+
+- init_img: images_outputs/dog_6.png
+  source_prompt: "A small black and brown [dog] sitting on a lush green field."
+  target_prompts:
+    - "A small black and brown dog sitting on a lush green field. The dog is wearing a [red top hat]."
+
+- init_img: images_outputs/dog_7.png
+  source_prompt: "A small black and brown [dog] sitting on a lush green field."
+  target_prompts:
+    - "A small black and brown dog sitting on a lush green field. The dog is wearing a [jeweled crown]."
+
+- init_img: images_outputs/dog_8.png
+  source_prompt: "A small black and brown [dog] sitting on a lush green field."
+  target_prompts:
+    - "A small black and brown [poodle] sitting on a lush green field."
+
+- init_img: images_outputs/dog_snow_1.png
+  source_prompt: "A [German Shepherd dog] standing in a snowy field."
+  target_prompts:
+    - "A [wooden sculpture of a dog] standing in a snowy field."
+
+- init_img: images_outputs/dog_snow_2.png
+  source_prompt: "A [German Shepherd dog] standing in a snowy field."
+  target_prompts:
+    - "A [wolf] standing in a snowy field."
+
+- init_img: images_outputs/dog_snow_3.png
+  source_prompt: "A [German Shepherd dog] standing in a snowy field."
+  target_prompts:
+    - "A [fox] standing in a snowy field."
+
+- init_img: images_outputs/dog_snow_4.png
+  source_prompt: "A [German Shepherd dog] standing in a snowy field."
+  target_prompts:
+    - "A [Husky dog] standing in a snowy field."
+
+- init_img: images_outputs/dog_snow_5.png
+  source_prompt: "A [German Shepherd dog] standing in a snowy field."
+  target_prompts:
+    - "A [Golden Retriever dog] standing in a snowy field."
+
+- init_img: images_outputs/dog_snow_6.png
+  source_prompt: "A [German Shepherd dog] standing in a snowy field."
+  target_prompts:
+    - "A [bear] standing in a snowy field."
+
+- init_img: images_outputs/dog_snow_7.png
+  source_prompt: "A [German Shepherd dog] standing in a snowy field."
+  target_prompts:
+    - "A [baby deer] standing in a snowy field."
+
+- init_img: images_outputs/dogs_1.png
+  source_prompt: "Two [dingo dogs] standing close to each other in a wooded area. They appear to be sniffing each other, possibly engaging in a playful interaction."
+  target_prompts:
+    - "Two [red foxes] standing close to each other in a wooded area. They appear to be sniffing each other, possibly engaging in a playful interaction."
+
+- init_img: images_outputs/dogs_2.png
+  source_prompt: "Two [dingo dogs] standing close to each other in a wooded area. They appear to be sniffing each other, possibly engaging in a playful interaction."
+  target_prompts:
+    - "Two [wolves] standing close to each other in a wooded area. They appear to be sniffing each other, possibly engaging in a playful interaction."
+
+- init_img: images_outputs/dogs_3.png
+  source_prompt: "Two [dingo dogs] standing close to each other in a wooded area. They appear to be sniffing each other, possibly engaging in a playful interaction."
+  target_prompts:
+    - "Two [Huskies] standing close to each other in a wooded area. They appear to be sniffing each other, possibly engaging in a playful interaction."
+
+- init_img: images_outputs/dogs2_1.png
+  source_prompt: "Two [dogs] standing on a grassy hillside. One [dog] positioned to the right of the other. This [dog] has light brown spots on his face, legs and tail."
+  target_prompts:
+    - "Two [wolves] standing on a grassy hillside. One [wolf] positioned to the right of the other."
+
+- init_img: images_outputs/drawing_horse_1.png
+  source_prompt: "A black and white sketch of a [horse], showcasing its grace and beauty. The [horse] is positioned in the center of the image, with its head slightly tilted to the left."
+  target_prompts:
+    - "A black and white sketch of a [unicorn], showcasing its grace and beauty. The [unicorn] is positioned in the center of the image, with its head slightly tilted to the left."
+
+- init_img: images_outputs/duck_1.png
+  source_prompt: "A [brown duck] swimming in a lake. The [duck] is floating on the surface of the water, surrounded by a few ripples. The [duck] is preening its feathers. The scene is set against a black background, which emphasizes the [duck's] presence in the water."
+  target_prompts:
+    - "A [colorful duck] swimming in a lake. The [colorful duck] is floating on the surface of the water, surrounded by a few ripples. The scene is set against a black background, which emphasizes the [colorful duck's] presence in the water."
+
+- init_img: images_outputs/duck_2.png
+  source_prompt: "A [brown duck] swimming in a lake. The [duck] is floating on the surface of the water, surrounded by a few ripples. The [duck] is preening its feathers. The scene is set against a black background, which emphasizes the [duck's] presence in the water."
+  target_prompts:
+    - "A [black swan] swimming in a lake. The [black swan] is floating on the surface of the water, surrounded by a few ripples. The [black swan] is preening its feathers. The scene is set against a black background, which emphasizes the [black swan's] presence in the water."
+
+- init_img: images_outputs/duck_3.png
+  source_prompt: "A [brown duck] swimming in a lake. The [duck] is floating on the surface of the water, surrounded by a few ripples. The [duck] is preening its feathers. The scene is set against a black background, which emphasizes the [duck's] presence in the water."
+  target_prompts:
+    - "A [white swan] swimming in a lake. The [white swan] is floating on the surface of the water, surrounded by a few ripples. The scene is set against a black background, which emphasizes the [white swan's] presence in the water."
+
+- init_img: images_outputs/duck_4.png
+  source_prompt: "A [brown duck] swimming in a lake. The [duck] is floating on the surface of the water, surrounded by a few ripples. The [duck] is preening its feathers. The scene is set against a black background, which emphasizes the [duck's] presence in the water."
+  target_prompts:
+    - "A [goose] swimming in a lake. The [goose] is floating on the surface of the water, surrounded by a few ripples. The [goose] is preening its feathers. The scene is set against a black background, which emphasizes the [goose's] presence in the water."
+
+
+- init_img: images_outputs/flowers_draw_1.png
+  source_prompt: "A painting of three [red flowers], each with a long stem. The painting is done in watercolor, giving it a vibrant appearance"
+  target_prompts:
+    - "A painting of three [sunflowers], each with a long stem. The painting is done in watercolor, giving it a vibrant appearance"
+
+- init_img: images_outputs/flowers_draw_2.png
+  source_prompt: "A painting of three [red flowers], each with a long stem. The painting is done in watercolor, giving it a vibrant appearance"
+  target_prompts:
+    - "A painting of three [tulips], each with a long stem. The painting is done in watercolor, giving it a vibrant appearance"
+
+- init_img: images_outputs/flowers_1.png
+  source_prompt: "A vase filled with a beautiful bouquet of [pink, red and white flowers]."
+  target_prompts:
+    - "A vase filled with a beautiful bouquet of [orange, yellow and white flowers]."
+
+- init_img: images_outputs/flowers_2.png
+  source_prompt: "A vase filled with a beautiful bouquet of [pink, red and white flowers]."
+  target_prompts:
+    - "A vase filled with a beautiful bouquet of [blue, purple and white flowers]."
+
+- init_img: images_outputs/free_wifi_1.png
+  source_prompt: "A wooden table with a black board on it. The board displays the words \"[FREE WIFI]\" in white letters. The table is positioned in the center of the scene, and the board is placed on top of it."
+  target_prompts:
+    - "A wooden table with a black board on it. The board displays the words \"[FREE BEER]\" in white letters. The table is positioned in the center of the scene, and the board is placed on top of it."
+
+- init_img: images_outputs/free_wifi_2.png
+  source_prompt: "A wooden table with a black board on it. The board displays the words \"[FREE WIFI]\" in white letters. The table is positioned in the center of the scene, and the board is placed on top of it."
+  target_prompts:
+    - "A wooden table with a black board on it. The board displays the words \"[FREE HUGS]\" in white letters. The table is positioned in the center of the scene, and the board is placed on top of it."
+
+- init_img: images_outputs/gas_station_1.png
+  source_prompt: "A gas station with a white and red sign that reads \"[CAFE]\" There are several cars parked in front of the gas station, including a white car and a van."
+  target_prompts:
+    - "A gas station with a white and red sign that reads \"[CVPR]\" There are several cars parked in front of the gas station, including a white car and a van."
+
+- init_img: images_outputs/gas_station_2.png
+  source_prompt: "A gas station with a white and red sign that reads \"[CAFE]\" There are several cars parked in front of the gas station, including a white car and a van."
+  target_prompts:
+    - "A gas station with a white and red sign that reads \"[ICCV]\" There are several cars parked in front of the gas station, including a white car and a van."
+
+- init_img: images_outputs/gas_station_3.png
+  source_prompt: "A gas station with a white and red sign that reads \"[CAFE]\" There are several cars parked in front of the gas station, including a white car and a van."
+  target_prompts:
+    - "A gas station with a white and red sign that reads \"[ECCV]\" There are several cars parked in front of the gas station, including a white car and a van."
+
+- init_img: images_outputs/gas_station_4.png
+  source_prompt: "A gas station with a white and red sign that reads \"[CAFE]\" There are several cars parked in front of the gas station, including a white car and a van."
+  target_prompts:
+    - "A gas station with a white and red sign that reads \"[FOOD]\" There are several cars parked in front of the gas station, including a white car and a van."
+
+- init_img: images_outputs/gas_station_5.png
+  source_prompt: "A gas station with a white and red sign that reads \"[CAFE]\" There are several cars parked in front of the gas station, including a white car and a van."
+  target_prompts:
+    - "A gas station with a white and red sign that reads \"[LOVE]\" There are several cars parked in front of the gas station, including a white car and a van."
+
+- init_img: images_outputs/gas_station_6.png
+  source_prompt: "A gas station with a white and red sign that reads \"[CAFE]\" There are several cars parked in front of the gas station, including a white car and a van."
+  target_prompts:
+    - "A gas station with a white and red sign that reads \"[FREE]\" There are several cars parked in front of the gas station, including a white car and a van."
+
+- init_img: images_outputs/geese_1.png
+  source_prompt: "A flock of [geese] flying together in the sky. There are several [geese], spread across the scene, with some flying higher and others lower. The [geese] are flying in a cloudy sky."
+  target_prompts:
+    - "A flock of [ducks] flying together in the sky. There are several [ducks], spread across the scene, with some flying higher and others lower. The [ducks] are flying in a cloudy sky."
+
+- init_img: images_outputs/geese_2.png
+  source_prompt: "A flock of [geese] flying together in the sky. There are several [geese], spread across the scene, with some flying higher and others lower. The [geese] are flying in a cloudy sky."
+  target_prompts:
+    - "A flock of [swans] flying together in the sky. There are several [swans], spread across the scene, with some flying higher and others lower. The [swans] are flying in a cloudy sky."
+
+- init_img: images_outputs/geese_3.png
+  source_prompt: "A flock of [geese] flying together in the sky. There are several [geese], spread across the scene, with some flying higher and others lower. The [geese] are flying in a cloudy sky."
+  target_prompts:
+    - "A flock of [flamingos] flying together in the sky. There are several [flamingos], spread across the scene, with some flying higher and others lower. The [flamingos] are flying in a cloudy sky."
+
+- init_img: images_outputs/gray_bird_1.png
+  source_prompt: "A small blue and gray [bird] perched on a wooden fence or post. The [bird] is positioned towards the left side of the image"
+  target_prompts:
+    - "A small blue and gray [origami bird] perched on a wooden fence or post. The [origami bird] is positioned towards the left side of the image"
+
+- init_img: images_outputs/gray_bird_2.png
+  source_prompt: "A small [blue and gray bird] perched on a wooden fence or post. The [bird] is positioned towards the left side of the image"
+  target_prompts:
+    - "A small [red and gray bird] perched on a wooden fence or post. The [bird] is positioned towards the left side of the image"
+
+- init_img: images_outputs/gray_bird_3.png
+  source_prompt: "A small [blue and gray bird] perched on a wooden fence or post. The [bird] is positioned towards the left side of the image"
+  target_prompts:
+    - "A small [sculpture of a blue and gray bird] perched on a wooden fence or post. The [sculpture] is positioned towards the left side of the image"
+
+- init_img: images_outputs/gray_bird_4.png
+  source_prompt: "A small [blue and gray bird] perched on a wooden fence or post. The [bird] is positioned towards the left side of the image"
+  target_prompts:
+    - "A small [golden sculpture of a bird] perched on a wooden fence or post. The [golden sculpture] is positioned towards the left side of the image"
+
+- init_img: images_outputs/groceries_1.png
+  source_prompt: "A grocery list writing on a piece of brown paper with a black marker, which includes [BREAD], EGGS, and MILK. The grocery list is attached to a wall or refrigerator with a magnet. The magnet is red and white, possibly in the shape of a phone booth in London."
+  target_prompts:
+    - "A grocery list writing on a piece of brown paper with a black marker, which includes [BACON], EGGS, and MILK. The grocery list is attached to a wall or refrigerator with a magnet. The magnet is red and white, possibly in the shape of a phone booth in London."
+
+- init_img: images_outputs/groceries_2.png
+  source_prompt: "A grocery list writing on a piece of brown paper with a black marker, which includes [BREAD], EGGS, and MILK. The grocery list is attached to a wall or refrigerator with a magnet. The magnet is red and white, possibly in the shape of a phone booth in London."
+  target_prompts:
+    - "A grocery list writing on a piece of brown paper with a black marker, which includes [COFFEE], EGGS and MILK. The grocery list is attached to a wall or refrigerator with a magnet. The magnet is red and white, possibly in the shape of a phone booth in London."
+
+- init_img: images_outputs/groceries_3.png
+  source_prompt: "A grocery list writing on a piece of brown paper with a black marker, which includes [BREAD], EGGS, and MILK. The grocery list is attached to a wall or refrigerator with a magnet. The magnet is red and white, possibly in the shape of a phone booth in London."
+  target_prompts:
+    - "A grocery list writing on a piece of brown paper with a black marker, which includes [CVPR], EGGS, and MILK. The grocery list is attached to a wall or refrigerator with a magnet. The magnet is red and white, possibly in the shape of a phone booth in London."
+
+- init_img: images_outputs/groceries_4.png
+  source_prompt: "A grocery list writing on a piece of brown paper with a black marker, which includes [BREAD], EGGS, and MILK. The grocery list is attached to a wall or refrigerator with a magnet. The magnet is red and white, possibly in the shape of a phone booth in London."
+  target_prompts:
+    - "A grocery list writing on a piece of brown paper with a black marker, which includes [ECCV], EGGS, and MILK. The grocery list is attached to a wall or refrigerator with a magnet. The magnet is red and white, possibly in the shape of a phone booth in London."
+
+- init_img: images_outputs/groceries_5.png
+  source_prompt: "A grocery list writing on a piece of brown paper with a black marker, which includes [BREAD], EGGS, and MILK. The grocery list is attached to a wall or refrigerator with a magnet. The magnet is red and white, possibly in the shape of a phone booth in London."
+  target_prompts:
+    - "A grocery list writing on a piece of brown paper with a black marker, which includes [ICCV], EGGS, and MILK. The grocery list is attached to a wall or refrigerator with a magnet. The magnet is red and white, possibly in the shape of a phone booth in London."
+
+- init_img: images_outputs/horse_silhouette_1.png
+  source_prompt: "A black silhouette of a [horse], showcasing its elegant and powerful form. The [horse] is captured in motion, with its front legs raised and its head held high."
+  target_prompts:
+    - "A black silhouette of a [unicorn], showcasing its elegant and powerful form. The [unicorn] is captured in motion, with its front legs raised and its head held high."
+
+- init_img: images_outputs/horse_1.png
+  source_prompt: "A white [horse] running through a grassy field. The [horse] appears to be galloping, creating a sense of motion and energy in the image. The field is surrounded by a forest, with trees visible in the background. The overall atmosphere of the scene is lively and dynamic, capturing the [horse's] freedom and grace as it moves through the natural environment."
+  target_prompts:
+    - "A white [unicorn] running through a grassy field. The [unicorn] appears to be galloping, creating a sense of motion and energy in the image. The field is surrounded by a forest, with trees visible in the background. The overall atmosphere of the scene is lively and dynamic, capturing the [unicorn's] freedom and grace as it moves through the natural environment."
+
+- init_img: images_outputs/horse_2.png
+  source_prompt: "A [white horse] running through a grassy field. The [horse] appears to be galloping, creating a sense of motion and energy in the image. The field is surrounded by a forest, with trees visible in the background. The overall atmosphere of the scene is lively and dynamic, capturing the [horse's] freedom and grace as it moves through the natural environment."
+  target_prompts:
+    - "A [pink toy horse] running through a grassy field. The [pink toy horse] appears to be galloping, creating a sense of motion and energy in the image. The field is surrounded by a forest, with trees visible in the background. The overall atmosphere of the scene is lively and dynamic, capturing the [pink toy horse's] freedom and grace as it moves through the natural environment."
+
+- init_img: images_outputs/horse_3.png
+  source_prompt: "A [white horse] running through a grassy field. The [horse] appears to be galloping, creating a sense of motion and energy in the image. The field is surrounded by a forest, with trees visible in the background. The overall atmosphere of the scene is lively and dynamic, capturing the [horse's] freedom and grace as it moves through the natural environment."
+  target_prompts:
+    - "A [sculpture bronze horse] running through a grassy field. The [sculpture bronze horse] appears to be galloping, creating a sense of motion and energy in the image. The field is surrounded by a forest, with trees visible in the background. The overall atmosphere of the scene is lively and dynamic, capturing the [sculpture bronze horse's] freedom and grace as it moves through the natural environment."
+
+- init_img: images_outputs/horse_4.png
+  source_prompt: "A [white horse] running through a grassy field. The horse appears to be galloping, creating a sense of motion and energy in the image. The field is surrounded by a forest, with trees visible in the background. The overall atmosphere of the scene is lively and dynamic, capturing the horse's freedom and grace as it moves through the natural environment."
+  target_prompts:
+    - "A [brown horse] running through a grassy field. The horse appears to be galloping, creating a sense of motion and energy in the image. The field is surrounded by a forest, with trees visible in the background. The overall atmosphere of the scene is lively and dynamic, capturing the horse's freedom and grace as it moves through the natural environment."
+
+- init_img: images_outputs/iguana_1.png
+  source_prompt: "A large [orange lizard] sitting on a rock near the ocean. The lizard is positioned in the center of the scene, with the ocean waves visible in the background. The rock is located close to the water, providing a picturesque setting for the lizard's resting spot."
+  target_prompts:
+    - "A large [green lizard] sitting on a rock near the ocean. The lizard is positioned in the center of the scene, with the ocean waves visible in the background. The rock is located close to the water, providing a picturesque setting for the lizard's resting spot."
+
+- init_img: images_outputs/iguana_2.png
+  source_prompt: "A large [orange lizard] sitting on a rock near the ocean. The lizard is positioned in the center of the scene, with the ocean waves visible in the background. The rock is located close to the water, providing a picturesque setting for the lizard's resting spot."
+  target_prompts:
+    - "A large [blue lizard] sitting on a rock near the ocean. The lizard is wearing a [top hat]. The lizard is positioned in the center of the scene, with the ocean waves visible in the background. The rock is located close to the water, providing a picturesque setting for the lizard's resting spot."
+
+- init_img: images_outputs/iguana_3.png
+  source_prompt: "A large [orange lizard] sitting on a rock near the ocean. The [lizard] is positioned in the center of the scene, with the ocean waves visible in the background. The rock is located close to the water, providing a picturesque setting for the [lizard's] resting spot."
+  target_prompts:
+    - "A large [frog] sitting on a rock near the ocean. The [frog] is positioned in the center of the scene, with the ocean waves visible in the background. The rock is located close to the water, providing a picturesque setting for the [frog's] resting spot."
+
+- init_img: images_outputs/iguana_4.png
+  source_prompt: "A large [orange lizard] sitting on a rock near the ocean. The [lizard] is positioned in the center of the scene, with the ocean waves visible in the background. The rock is located close to the water, providing a picturesque setting for the [lizard's] resting spot."
+  target_prompts:
+    - "A large [crocodile] sitting on a rock near the ocean. The [crocodile] is positioned in the center of the scene, with the ocean waves visible in the background. The rock is located close to the water, providing a picturesque setting for the [crocodile's] resting spot."
+
+- init_img: images_outputs/iguana_5.png
+  source_prompt: "A large [orange lizard] sitting on a rock near the ocean. The [lizard] is positioned in the center of the scene, with the ocean waves visible in the background. The rock is located close to the water, providing a picturesque setting for the [lizard's] resting spot."
+  target_prompts:
+    - "A large [dragon] sitting on a rock near the ocean. The [dragon] is positioned in the center of the scene, with the ocean waves visible in the background. The rock is located close to the water, providing a picturesque setting for the [dragon's] resting spot."
+
+- init_img: images_outputs/japanese_castle_1.png
+  source_prompt: "A large, white, [Japanese castle] with a distinctive pagoda-style roof. The [castle] is surrounded by green trees. The [castle] is situated on a hill, giving it a majestic appearance."
+  target_prompts:
+    - "A large, white, [Japanese castle made out of lego bricks] with a distinctive pagoda-style roof. The [lego castle] is surrounded by green trees, creating a serene and picturesque scene. The [lego castle] is situated on a hill, giving it a majestic appearance."
+
+- init_img: images_outputs/jump_kick_1.png
+  source_prompt: "A [woman in a white uniform] kicking in the air. She appears to be in the middle of a karate kick, showcasing her skill and agility. The scene takes place outdoors, in a park."
+  target_prompts:
+    - "A [shiny silver humanoid robot] kicking in the air. It appears to be in the middle of a karate kick, showcasing its skill and agility. The scene takes place outdoors, in a park."
+
+- init_img: images_outputs/jump_kick_2.png
+  source_prompt: "A [woman in a white uniform] kicking in the air. She appears to be in the middle of a karate kick, showcasing her skill and agility. The scene takes place outdoors, in a park."
+  target_prompts:
+    - "A [bronze statue of a woman] kicking in the air. It appears to be in the middle of a karate kick, showcasing her skill and agility. The scene takes place outdoors, in a park."
+
+- init_img: images_outputs/jump_kick_3.png
+  source_prompt: "A [woman in a white uniform] kicking in the air. She appears to be in the middle of a karate kick, showcasing her skill and agility. The scene takes place outdoors, in a park."
+  target_prompts:
+    - "A [golden sculpture of a woman] kicking in the air. It appears to be in the middle of a karate kick, showcasing her skill and agility. The scene takes place outdoors, in a park."
+
+- init_img: images_outputs/jump_kick_4.png
+  source_prompt: "A [woman in a white uniform] kicking in the air. She appears to be in the middle of a karate kick, showcasing her skill and agility. The scene takes place outdoors, in a park."
+  target_prompts:
+    - "A [marble statue of a woman] kicking in the air. It appears to be in the middle of a karate kick, showcasing her skill and agility. The scene takes place outdoors, in a park."
+
+- init_img: images_outputs/jump_yay_1.png
+  source_prompt: "A [man wearing a white shirt and black shorts] jumping in the air with his left arm raised. He appears to be enjoying the moment and is smiling. The background consists of a cloudy sky, which adds to the overall atmosphere of the scene."
+  target_prompts:
+    - "A [shiny silver humanoid robot] jumping in the air with its left arm raised. It appears to be enjoying the moment and is smiling. The background consists of a cloudy sky, which adds to the overall atmosphere of the scene."
+
+- init_img: images_outputs/jump_yay_2.png
+  source_prompt: "A [man wearing a white shirt and black shorts] jumping in the air with his left arm raised. He appears to be enjoying the moment and is smiling. The background consists of a cloudy sky, which adds to the overall atmosphere of the scene."
+  target_prompts:
+    - "A [bronze statue of a man] jumping in the air with his left arm raised. He appears to be enjoying the moment and is smiling. The background consists of a cloudy sky, which adds to the overall atmosphere of the scene."
+
+- init_img: images_outputs/jump_yay_3.png
+  source_prompt: "A [man wearing a white shirt and black shorts] jumping in the air with his left arm raised. He appears to be enjoying the moment and is smiling. The background consists of a cloudy sky, which adds to the overall atmosphere of the scene."
+  target_prompts:
+    - "A [golden sculpture of a man] jumping in the air with his left arm raised. He appears to be enjoying the moment and is smiling. The background consists of a cloudy sky, which adds to the overall atmosphere of the scene."
+
+- init_img: images_outputs/jump_yay_4.png
+  source_prompt: "A [man wearing a white shirt and black shorts] jumping in the air with his left arm raised. He appears to be enjoying the moment and is smiling. The background consists of a cloudy sky, which adds to the overall atmosphere of the scene."
+  target_prompts:
+    - "[Superman] jumping in the air with his left arm raised. He appears to be enjoying the moment and is smiling. The background consists of a cloudy sky, which adds to the overall atmosphere of the scene."
+
+- init_img: images_outputs/kid_running_1.png
+  source_prompt: "A [young boy] running through a grassy field. He appears to be enjoying his time outdoors. The field is surrounded by trees, providing a natural and serene environment."
+  target_prompts:
+    - "A [shiny silver robot] running through a grassy field. It appears to be enjoying its time outdoors. The field is surrounded by trees, providing a natural and serene environment."
+
+- init_img: images_outputs/kid_running_2.png
+  source_prompt: "A [young boy] running through a grassy field. He appears to be enjoying his time outdoors. The field is surrounded by trees, providing a natural and serene environment."
+  target_prompts:
+    - "A [futuristic robot] running through a grassy field. It appears to be enjoying its time outdoors. The field is surrounded by trees, providing a natural and serene environment."
+
+- init_img: images_outputs/kid_running_3.png
+  source_prompt: "A [young boy] running through a grassy field. He appears to be enjoying his time outdoors. The field is surrounded by trees, providing a natural and serene environment."
+  target_prompts:
+    - "A [sculpture of a young boy] running through a grassy field. He appears to be enjoying his time outdoors. The field is surrounded by trees, providing a natural and serene environment."
+
+- init_img: images_outputs/kid_running_4.png
+  source_prompt: "A [young boy] running through a grassy field. He appears to be enjoying his time outdoors. The field is surrounded by trees, providing a natural and serene environment."
+  target_prompts:
+    - "A [wooden sculpture of a young boy] running through a grassy field. He appears to be enjoying his time outdoors. The field is surrounded by trees, providing a natural and serene environment."
+
+- init_img: images_outputs/lighthouse_1.png
+  source_prompt: "The image features a [tall white lighthouse] standing prominently on a hill, with a beautiful blue sky in the background. The [lighthouse] is illuminated by a bright light, making it a prominent landmark in the scene."
+  target_prompts:
+    - "The image features a [space rocket] prominently on a hill, with a beautiful blue sky in the background. The [space rocket] is illuminated by a bright light, making it a prominent landmark in the scene."
+
+- init_img: images_outputs/lighthouse_2.png
+  source_prompt: "The image features a [tall white lighthouse] standing prominently on a hill, with a beautiful blue sky in the background. The [lighthouse] is illuminated by a bright light, making it a prominent landmark in the scene."
+  target_prompts:
+    - "The image features [Rapunzel's tower] standing prominently on a hill, with a beautiful blue sky in the background. The [Rapunzel's tower] is illuminated by a bright light, making it a prominent landmark in the scene."
+
+- init_img: images_outputs/lighthouse_3.png
+  source_prompt: "The image features a [tall white lighthouse] standing prominently on a hill, with a beautiful blue sky in the background. The [lighthouse] is illuminated by a bright light, making it a prominent landmark in the scene."
+  target_prompts:
+    - "The image features the [Eiffel tower] standing prominently on a hill, with a beautiful blue sky in the background. The [Eiffel tower] is illuminated by a bright light, making it a prominent landmark in the scene."
+
+- init_img: images_outputs/lighthouse_4.png
+  source_prompt: "The image features a tall [white lighthouse] standing prominently on a hill, with a beautiful blue sky in the background. The [lighthouse] is illuminated by a bright light, making it a prominent landmark in the scene."
+  target_prompts:
+    - "The image features a tall [obelisk] standing prominently on a hill, with a beautiful blue sky in the background. The [obelisk] is illuminated by a bright light, making it a prominent landmark in the scene."
+
+- init_img: images_outputs/lighthouse_5.png
+  source_prompt: "The image features a [tall white lighthouse] standing prominently on a hill, with a beautiful blue sky in the background. The [lighthouse] is illuminated by a bright light, making it a prominent landmark in the scene."
+  target_prompts:
+    - "The image features [Big ben clock tower] standing prominently on a hill, with a beautiful blue sky in the background. The [Big ben clock tower] is illuminated by a bright light, making it a prominent landmark in the scene."
+
+- init_img: images_outputs/luna_1.png
+  source_prompt: "A neon sign for a restaurant called [Luna], which is located on a street corner. The sign is illuminated with red and orange colors."
+  target_prompts:
+    - "A neon sign for a restaurant called [Sol], which is located on a street corner. The sign is illuminated with red and orange colors."
+
+- init_img: images_outputs/luna_2.png
+  source_prompt: "A neon sign for a restaurant called [Luna], which is located on a street corner. The sign is illuminated with red and orange colors."
+  target_prompts:
+    - "A neon sign for a restaurant called [CVPR], which is located on a street corner. The sign is illuminated with red and orange colors."
+
+- init_img: images_outputs/luna_3.png
+  source_prompt: "A neon sign for a restaurant called [Luna], which is located on a street corner. The sign is illuminated with red and orange colors."
+  target_prompts:
+    - "A neon sign for a restaurant called [ICCV], which is located on a street corner. The sign is illuminated with red and orange colors."
+
+- init_img: images_outputs/luna_4.png
+  source_prompt: "A neon sign for a restaurant called [Luna], which is located on a street corner. The sign is illuminated with red and orange colors."
+  target_prompts:
+    - "A neon sign for a restaurant called [ECCV], which is located on a street corner. The sign is illuminated with red and orange colors."
+
+- init_img: images_outputs/luna_5.png
+  source_prompt: "A neon sign for a restaurant called [Luna], which is located on a street corner. The sign is illuminated with red and orange colors."
+  target_prompts:
+    - "A neon sign for a restaurant with the word [WELCOME], which is located on a street corner. The sign is illuminated with red and orange colors."
+
+- init_img: images_outputs/luna_6.png
+  source_prompt: "A neon sign for a restaurant called [Luna], which is located on a street corner. The sign is illuminated with red and orange colors."
+  target_prompts:
+    - "A neon sign for a restaurant with the word [HI], which is located on a street corner. The sign is illuminated with red and orange colors."
+
+- init_img: images_outputs/luna_7.png
+  source_prompt: "A neon sign for a restaurant called [Luna], which is located on a street corner. The sign is illuminated with red and orange colors."
+  target_prompts:
+    - "A neon sign for a restaurant with an [heart] on it, which is located on a street corner. The sign is illuminated with red and orange colors."
+
+- init_img: images_outputs/meditation_1.png
+  source_prompt: "A [woman] sitting on the floor in a room and meditating."
+  target_prompts:
+    - "A [wooden statue of a woman] sitting on the floor in a room and meditating."
+
+- init_img: images_outputs/meditation1_1.png
+  source_prompt: "A [man] sitting on the ground and appears to be in a relaxed position, meditating."
+  target_prompts:
+    - "A [sand sculpture of man] sitting on the ground and appears to be in a relaxed position, meditating."
+
+- init_img: images_outputs/meditation1_2.png
+  source_prompt: "A [man] sitting on the ground and appears to be in a relaxed position, meditating."
+  target_prompts:
+    - "A [golden sculpture of buddha] sitting on the ground and appears to be in a relaxed position, meditating."
+
+- init_img: images_outputs/meditation1_3.png
+  source_prompt: "A [man] sitting on the ground and appears to be in a relaxed position, meditating."
+  target_prompts:
+    - "A [wooden statue of a buddha] sitting on the ground and appears to be in a relaxed position, meditating."
+
+- init_img: images_outputs/meditation1_4.png
+  source_prompt: "A [man] sitting on the ground and appears to be in a relaxed position, meditating."
+  target_prompts:
+    - "A [golden sculpture of man] sitting on the ground and appears to be in a relaxed position, meditating."
+
+- init_img: images_outputs/meditation1_5.png
+  source_prompt: "A [man] sitting on the ground and appears to be in a relaxed position, meditating."
+  target_prompts:
+    - "A [wooden sculpture of man] sitting on the ground and appears to be in a relaxed position, meditating."
+
+- init_img: images_outputs/milk_1.png
+  source_prompt: "A glass of [milk] placed on a wooden table. The glass is filled with [milk], and a straw is inserted into it."
+  target_prompts:
+    - "A glass of [chocolate milk] placed on a wooden table. The glass is filled with [chocolate milk], and a straw is inserted into it."
+
+- init_img: images_outputs/milk_2.png
+  source_prompt: "A glass of [milk] placed on a wooden table. The glass is filled with [milk], and a straw is inserted into it."
+  target_prompts:
+    - "A glass of [beer] placed on a wooden table. The glass is filled with [beer], and a straw is inserted into it."
+
+- init_img: images_outputs/milk_3.png
+  source_prompt: "A glass of [milk] placed on a wooden table. The glass is filled with [milk], and a straw is inserted into it."
+  target_prompts:
+    - "A glass of [milkshake] placed on a wooden table. The glass is filled with [milkshake], and a straw is inserted into it. There is [cream on top of the milkshake] and a [cherry on top of the cream]."
+
+- init_img: images_outputs/milk_4.png
+  source_prompt: "A glass of [milk] placed on a wooden table. The glass is filled with milk, and a straw is inserted into it."
+  target_prompts:
+    - "A glass of milk placed on a wooden table. The glass is filled with milk, and a straw is inserted into it. There is [whipped cream] on top of the milk."
+
+- init_img: images_outputs/mountain_black_1.png
+  source_prompt: "A large [green hill] in the middle of a vast, black, and barren landscape."
+  target_prompts:
+    - "A large [egyptian pyramid] in the middle of a vast, black, and barren landscape."
+
+- init_img: images_outputs/mountain_black_2.png
+  source_prompt: "A large [green hill] in the middle of a vast, black, and barren landscape."
+  target_prompts:
+    - "A large [mesoamerican pyramid] in the middle of a vast, black, and barren landscape."
+
+- init_img: images_outputs/mountain_black_3.png
+  source_prompt: "A large [green hill] in the middle of a vast, black, and barren landscape."
+  target_prompts:
+    - "A large [elegant wedding cake] with multiple tiers, beautifully decorated with roses and intricate ornaments in the middle of a vast, black, and barren landscape."
+
+- init_img: images_outputs/mountain_black_4.png
+  source_prompt: "A [large green hill] in the middle of a vast, black, and barren landscape."
+  target_prompts:
+    - "A [kugelhopf cake powdered with sugar] in the middle of a vast, black, and barren landscape."
+
+- init_img: images_outputs/mountain_black_5.png
+  source_prompt: "A large [green hill] in the middle of a vast, black, and barren landscape."
+  target_prompts:
+    - "A large [volcano], during a violent eruption with a ot of black smoke and lava, in the middle of a vast, black, and barren landscape."
+
+- init_img: images_outputs/muffins_1.png
+  source_prompt: "A plate of white muffins, decorated with a few [raspberries]."
+  target_prompts:
+    - "A plate of white muffins, decorated with a few [strawberries]."
+
+- init_img: images_outputs/parrot_1.png
+  source_prompt: "A [colorful parrot] perched on a tree branch. The [parrot] is [predominantly blue], with a mix of red, green, and yellow colors. It sitting comfortably on the branch. The tree itself is filled with green leaves, creating a lush and vibrant backdrop for the [parrot]."
+  target_prompts:
+    - "A [glass sculpture of a colorful parrot] perched on a tree branch. The [glass sculpture of the parrot] is [predominantly red], with a mix of blue, green, and yellow colors. It sitting comfortably on the branch. The tree itself is filled with green leaves, creating a lush and vibrant backdrop for the [glass sculpture of the parrot]."
+
+- init_img: images_outputs/parrot_2.png
+  source_prompt: "A [colorful parrot] perched on a tree branch. The [parrot] is [predominantly blue], with a mix of red, green, and yellow colors. It sitting comfortably on the branch. The tree itself is filled with green leaves, creating a lush and vibrant backdrop for the [parrot]."
+  target_prompts:
+    - "An [origami of a colorful parrot] perched on a tree branch. The [origami of the parrot] is [predominantly red], with a mix of blue, green, and yellow colors. It sitting comfortably on the branch. The tree itself is filled with green leaves, creating a lush and vibrant backdrop for the [origami of the parrot]."
+
+- init_img: images_outputs/parrot_3.png
+  source_prompt: "A [colorful parrot] perched on a tree branch. The [parrot] is predominantly blue, with a mix of red, green, and yellow colors. It sitting comfortably on the branch. The tree itself is filled with green leaves, creating a lush and vibrant backdrop for the [parrot]."
+  target_prompts:
+    - "A [gray pigeon] perched on a tree branch. The [pigeon] is predominantly gray. It sitting comfortably on the branch. The tree itself is filled with green leaves, creating a lush and vibrant backdrop for the [pigeon]."
+
+- init_img: images_outputs/parrot_4.png
+  source_prompt: "A [colorful parrot] perched on a tree branch. The [parrot] is predominantly blue, with a mix of red, green, and yellow colors. It sitting comfortably on the branch. The tree itself is filled with green leaves, creating a lush and vibrant backdrop for the [parrot]."
+  target_prompts:
+    - "A colorful [lego parrot] perched on a tree branch. The [lego parrot] is predominantly blue, with a mix of red, green, and yellow colors. It sitting comfortably on the branch. The tree itself is filled with green leaves, creating a lush and vibrant backdrop for the [lego parrot]."
+
+- init_img: images_outputs/parrot2_1.png
+  source_prompt: "A [colorful parrot] perched on top of a tall, brightly colored flower. The [parrot] is positioned towards the center of the scene, with its vibrant colors contrasting beautifully with the flower's hues."
+  target_prompts:
+    - "A [glass sculpture of a colorful parrot] perched on top of a tall, brightly colored flower. The [glass sculpture of the parrot] is positioned towards the center of the scene, with its vibrant colors contrasting beautifully with the flower's hues."
+
+- init_img: images_outputs/parrots_1.png
+  source_prompt: "Two colorful [parrots] sitting on a wooden stump or log. They are positioned close to each other, with one parrot on the left side and the other on the right side of the stump. The parrot's wings have blue feathers and their body is yellow."
+  target_prompts:
+    - "Two colorful parrots sitting on a wooden stump or log. They are positioned close to each other, with one parrot on the left side and the other on the right side of the stump. The parrot's wings have blue feathers and their body is yellow. Both parrots have a [top hat] on their head."
+
+- init_img: images_outputs/parrots_2.png
+  source_prompt: "Two colorful [parrots] sitting on a wooden stump or log. They are positioned close to each other, with one [parrot] on the left side and the other on the right side of the stump. The [parrot's] wings have blue feathers and their body is yellow."
+  target_prompts:
+    - "Two colorful [origami parrots] sitting on a wooden stump or log. They are positioned close to each other, with one [origami parrot] on the left side and the other on the right side of the stump. The [origami parrot's] wings have blue feathers and their body is yellow."
+
+- init_img: images_outputs/parrots_3.png
+  source_prompt: "Two colorful [parrots] sitting on a wooden stump or log. They are positioned close to each other, with one [parrot] on the left side and the other on the right side of the stump. The [parrot's] wings have blue feathers and their body is yellow."
+  target_prompts:
+    - "A [sculpture of two colorful parrots] sitting on a wooden stump or log. They are positioned close to each other, with one [parrot sculpture] on the left side and the other on the right side of the stump. The [parrot sculpture's] wings have blue feathers and their body is yellow."
+
+- init_img: images_outputs/parrots2_1.png
+  source_prompt: "Two colorful [parrots] perched on a rocky surface. The parrots are positioned close to each other, with one parrot on the left side and the other on the right side of the rock. The parrot colors are predominantly red."
+  target_prompts:
+    - "Two colorful parrots perched on a rocky surface. Both parrots have a [crown] on their head. The parrots are positioned close to each other, with one parrot on the left side and the other on the right side of the rock. The parrot colors are predominantly red."
+
+- init_img: images_outputs/penguins_1.png
+  source_prompt: "Two [penguins] standing in a lake. They are positioned close to each other, with one [penguin] on the left side and the other on the right side of the picture."
+  target_prompts:
+    - "Two [origami penguins] standing in a lake. They are positioned close to each other, with one [origami penguin] on the left side and the other on the right side of the picture."
+
+- init_img: images_outputs/penguins_2.png
+  source_prompt: "Two [penguins] standing in a lake. They are positioned close to each other, with one [penguin] on the left side and the other on the right side of the picture."
+  target_prompts:
+    - "A [sculpture of two penguins] standing in a lake. They are positioned close to each other, with one [penguin sculpture] on the left side and the other on the right side of the picture."
+
+- init_img: images_outputs/piece_of_cake_1.png
+  source_prompt: "A delicious [chocolate cake] with chocolate frosting, sitting on a dining table."
+  target_prompts:
+    - "A delicious chocolate cake with chocolate frosting and a [cherry on top], sitting on a dining table."
+
+- init_img: images_outputs/piece_of_cake_2.png
+  source_prompt: "A delicious [chocolate cake] with [chocolate frosting], sitting on a dining table."
+  target_prompts:
+    - "A delicious [red velvet cake] with [white frosting], sitting on a dining table."
+
+- init_img: images_outputs/piece_of_cake_3.png
+  source_prompt: "A delicious [chocolate cake] with [chocolate frosting], sitting on a dining table."
+  target_prompts:
+    - "A delicious [matcha cake] with [green frosting], sitting on a dining table."
+
+- init_img: images_outputs/pizza_1.png
+  source_prompt: "A large, cheesy [pizza] sitting on a wooden pizza board."
+  target_prompts:
+    - "A large, cheesy [pizza, topped with pineapple and ham], sitting on a wooden pizza board."
+
+- init_img: images_outputs/pizza_board_1.png
+  source_prompt: "A large pizza with cheese and [bits of meat]."
+  target_prompts:
+    - "A large pizza with cheese and [mushrooms]."
+
+- init_img: images_outputs/pizza_board_2.png
+  source_prompt: "A large pizza with cheese and [bits of meat]."
+  target_prompts:
+    - "A large pizza with cheese and [sausages]."
+
+- init_img: images_outputs/pizza_board_3.png
+  source_prompt: "A large pizza with cheese and [bits of meat]."
+  target_prompts:
+    - "A large pizza with cheese, [pineapple and ham]."
+
+- init_img: images_outputs/pizza_slice_1.png
+  source_prompt: "A pizza with thick crust, topped with [graded cheese and basil]."
+  target_prompts:
+    - "A pizza with thick crust, topped with [graded cheese, basil and pepperoni]."
+
+- init_img: images_outputs/pizza_slice_2.png
+  source_prompt: "A pizza with thick crust, topped with [graded cheese and basil]."
+  target_prompts:
+    - "A pizza with thick crust, topped with [graded cheese, basil and mushrooms]."
+
+- init_img: images_outputs/pizza_tomato_olive_1.png
+  source_prompt: "A large pizza, topped with [cheese, black olive, sliced tomatoes]."
+  target_prompts:
+    - "A large pizza, topped with [cheese, black olive, sliced tomatoes and a lot of pepperoni]."
+
+- init_img: images_outputs/pizza_tomato_olive_2.png
+  source_prompt: "A large pizza, topped with [cheese, black olive, sliced tomatoes]."
+  target_prompts:
+    - "A large pizza, topped with [cheese, black olive, sliced tomatoes and mushrooms]."
+
+- init_img: images_outputs/puppies_1.png
+  source_prompt: "Two adorable [golden retriever puppies] sitting in a grassy field. They are positioned close to each other, with one dog on the left and the other on the right. Both dogs have their mouths open, possibly panting."
+  target_prompts:
+    - "Two adorable [husky puppies] sitting in a grassy field. They are positioned close to each other, with one dog on the left and the other on the right. Both dogs have their mouths open, possibly panting or enjoying the outdoor environment."
+
+- init_img: images_outputs/puppies_2.png
+  source_prompt: "Two adorable [golden retriever puppies] sitting in a grassy field. They are positioned close to each other, with one [dog] on the left and the other on the right. Both [dogs] have their mouths open, possibly panting."
+  target_prompts:
+    - "Two adorable [bear cubs] sitting in a grassy field. They are positioned close to each other, with one [bear cub] on the left and the other on the right. Both [cubs] have their mouths open, possibly panting or enjoying the outdoor environment."
+
+- init_img: images_outputs/puppies_3.png
+  source_prompt: "Two adorable [golden retriever puppies] sitting in a grassy field. They are positioned close to each other, with one [dog] on the left and the other on the right. Both [dogs] have their mouths open, possibly panting."
+  target_prompts:
+    - "Two adorable [puppets of golden retriever puppies] sitting in a grassy field. They are positioned close to each other, with one [puppet] on the left and the other on the right. Both [puppets] have their mouths open, possibly panting or enjoying the outdoor environment."
+
+- init_img: images_outputs/puppies_4.png
+  source_prompt: "Two adorable [golden retriever puppies sitting] in a grassy field. They are positioned close to each other, with one dog on the left and the other on the right. Both dogs have their mouths open, possibly panting."
+  target_prompts:
+    - "Two adorable [golden retriever puppies laying] in a grassy field. They are positioned close to each other, with one dog on the left and the other on the right. Both dogs have their mouths open, possibly panting or enjoying the outdoor environment."
+
+- init_img: images_outputs/rabbit_1.png
+  source_prompt: "A small [brown and white rabbit] sitting in a grassy field. The [rabbit] is surrounded by a variety of white flowers."
+  target_prompts:
+    - "A small [sculpture of a rabbit] sitting in a grassy field. The [rabbit sculpture] is surrounded by a variety of white flowers."
+
+- init_img: images_outputs/rabbit_2.png
+  source_prompt: "A small [brown and white rabbit] sitting in a grassy field. The [rabbit] is surrounded by a variety of white flowers."
+  target_prompts:
+    - "A small [puppy] sitting in a grassy field. The [puppy] is surrounded by a variety of white flowers."
+
+- init_img: images_outputs/rabbit_3.png
+  source_prompt: "A small [brown and white rabbit] sitting in a grassy field. The [rabbit] is surrounded by a variety of white flowers."
+  target_prompts:
+    - "A small [kitten] sitting in a grassy field. The [kitten] is surrounded by a variety of white flowers."
+
+- init_img: images_outputs/rocks_1.png
+  source_prompt: "A stack of [gray rocks], laying on top of each other on a brown and gray beach. The [rocks] are arranged in a pyramid shape, creating an impressive and natural display. The brown and gray beach setting provides a serene and picturesque backdrop for this unique rock formation."
+  target_prompts:
+    - "A stack of [colorful macarons], laying on top of each other on a brown and gray beach. The [colorful macarons] are arranged in a pyramid shape, creating an impressive display. The brown and gray beach setting provides a serene and picturesque backdrop for this unique colorful macarons formation on a brown and gray beach."
+
+- init_img: images_outputs/rocks_2.png
+  source_prompt: "A stack of [gray rocks], laying on top of each other on a brown and gray beach. The [rocks] are arranged in a pyramid shape, creating an impressive and natural display. The brown and gray beach setting provides a serene and picturesque backdrop for this unique rock formation."
+  target_prompts:
+    - "A stack of [oreo cookies], laying on top of each other on a brown and gray beach. The [oreo cookies] are arranged in a pyramid shape, creating an impressive display. The brown and gray beach setting provides a serene and picturesque backdrop for this unique oreo cookies formation on a brown and gray beach."
+
+- init_img: images_outputs/rocks_3.png
+  source_prompt: "A [stack of gray rocks], laying on top of each other on a brown and gray beach. The rocks are arranged in a pyramid shape, creating an impressive and natural display. The brown and gray beach setting provides a serene and picturesque backdrop for this unique rock formation."
+  target_prompts:
+    - "A [tower] on a brown and gray beach. The brown and gray beach setting provides a serene and picturesque backdrop for this tower."
+
+- init_img: images_outputs/rocks_4.png
+  source_prompt: "A [stack of gray rocks], laying on top of each other on a brown and gray beach. The rocks are arranged in a pyramid shape, creating an impressive and natural display. The brown and gray beach setting provides a serene and picturesque backdrop for this unique rock formation."
+  target_prompts:
+    - "A [bonsai tree] on a brown and gray beach. The brown and gray beach setting provides a serene and picturesque backdrop for this bonsai tree."
+
+- init_img: images_outputs/rocks_5.png
+  source_prompt: "A [stack of gray rocks], laying on top of each other on a brown and gray beach. The rocks are arranged in a pyramid shape, creating an impressive and natural display. The brown and gray beach setting provides a serene and picturesque backdrop for this unique rock formation."
+  target_prompts:
+    - "A [jenga tower] game on a brown and gray beach. The brown and gray beach setting provides a serene and picturesque backdrop for this jenga tower."
+
+- init_img: images_outputs/rocks_6.png
+  source_prompt: "A stack of [gray rocks], laying on top of each other on a brown and gray beach. The [rocks] are arranged in a pyramid shape, creating an impressive and natural display. The brown and gray beach setting provides a serene and picturesque backdrop for this unique rock formation."
+  target_prompts:
+    - "A stack of [colorful wooden blocks], laying on top of each other on a brown and gray beach. The [colorful wooden blocks] are arranged in a pyramid shape, creating an impressive and natural display. The brown and gray beach setting provides a serene and picturesque backdrop for this unique colorful wooden blocks formation."
+
+- init_img: images_outputs/rooster_1.png
+  source_prompt: "A large, colorful [rooster] standing on a tree branch."
+  target_prompts:
+    - "A large, colorful [glass sculpture of a rooster] standing on a tree branch."
+
+- init_img: images_outputs/rooster_2.png
+  source_prompt: "A large, colorful [rooster] standing on a tree branch."
+  target_prompts:
+    - "A large, colorful [origami rooster] standing on a tree branch."
+
+- init_img: images_outputs/sign_1.png
+  source_prompt: "A large white billboard with a bold message written in black letters. The message reads, \"[LOVE] IS ALL YOU NEED.\" The billboard is prominently displayed in the scene, capturing the viewer's attention."
+  target_prompts:
+    - "A large white billboard with a bold message written in black letters. The message reads, \"[CVPR] IS ALL YOU NEED.\" The billboard is prominently displayed in the scene, capturing the viewer's attention."
+
+- init_img: images_outputs/sign_2.png
+  source_prompt: "A large white billboard with a bold message written in black letters. The message reads, \"[LOVE] IS ALL YOU NEED.\" The billboard is prominently displayed in the scene, capturing the viewer's attention."
+  target_prompts:
+    - "A large white billboard with a bold message written in black letters. The message reads, \"[ECCV] IS ALL YOU NEED.\" The billboard is prominently displayed in the scene, capturing the viewer's attention."
+
+- init_img: images_outputs/sign_3.png
+  source_prompt: "A large white billboard with a bold message written in black letters. The message reads, \"[LOVE] IS ALL YOU NEED.\" The billboard is prominently displayed in the scene, capturing the viewer's attention."
+  target_prompts:
+    - "A large white billboard with a bold message written in black letters. The message reads, \"[ICCV] IS ALL YOU NEED.\" The billboard is prominently displayed in the scene, capturing the viewer's attention."
+
+- init_img: images_outputs/sign_4.png
+  source_prompt: "A large white billboard with a bold message written in black letters. The message reads, \"[LOVE] IS ALL YOU NEED.\" The billboard is prominently displayed in the scene, capturing the viewer's attention."
+  target_prompts:
+    - "A large white billboard with a bold message written in black letters. The message reads, \"[FLOW] IS ALL YOU NEED.\" The billboard is prominently displayed in the scene, capturing the viewer's attention."
+
+- init_img: images_outputs/steak_1.png
+  source_prompt: "A [steak] accompanied by a side of leaf salad."
+  target_prompts:
+    - "A [bread roll] accompanied by a side of leaf salad."
+
+- init_img: images_outputs/steak_2.png
+  source_prompt: "A [steak] accompanied by a side of leaf salad."
+  target_prompts:
+    - "A [schnitzel] accompanied by a side of leaf salad."
+
+- init_img: images_outputs/steak_3.png
+  source_prompt: "A [steak] accompanied by a side of leaf salad."
+  target_prompts:
+    - "A [lobster tail] accompanied by a side of leaf salad."
+
+- init_img: images_outputs/steak_4.png
+  source_prompt: "A [steak] accompanied by a side of leaf salad."
+  target_prompts:
+    - "A [crab cake] accompanied by a side of leaf salad."
+
+- init_img: images_outputs/steak_5.png
+  source_prompt: "A [steak] accompanied by a side of leaf salad."
+  target_prompts:
+    - "A [chocolate cake] accompanied by a side of leaf salad."
+
+- init_img: images_outputs/steak_6.png
+  source_prompt: "A [steak] accompanied by a side of leaf salad."
+  target_prompts:
+    - "A [raw steak] accompanied by a side of leaf salad."
+
+- init_img: images_outputs/steak_7.png
+  source_prompt: "A [steak] accompanied by a side of leaf salad."
+  target_prompts:
+    - "A [quiche] accompanied by a side of leaf salad."
+
+- init_img: images_outputs/steak_8.png
+  source_prompt: "A [steak] accompanied by a side of leaf salad."
+  target_prompts:
+    - "[Shrimps] accompanied by a side of leaf salad."
+
+- init_img: images_outputs/steak_dinner_1.png
+  source_prompt: "A delicious meal consisting of [sliced steak], vegetables, and sauce."
+  target_prompts:
+    - "A delicious meal consisting of [sliced grilled salmon], vegetables, and sauce."
+
+- init_img: images_outputs/stop_1.png
+  source_prompt: "A [stop] sign prominently placed in a field of yellow flowers."
+  target_prompts:
+    - "A sign that says [CVPR] prominently placed in a field of yellow flowers."
+
+- init_img: images_outputs/stop_2.png
+  source_prompt: "A [stop] sign prominently placed in a field of yellow flowers."
+  target_prompts:
+    - "A sign that says [ICCV] prominently placed in a field of yellow flowers."
+
+- init_img: images_outputs/stop_3.png
+  source_prompt: "A [stop] sign prominently placed in a field of yellow flowers."
+  target_prompts:
+    - "A sign that says [ECCV] prominently placed in a field of yellow flowers."
+
+- init_img: images_outputs/stop_arrow_1.png
+  source_prompt: "A [stop] sign above a blue sign with arrow pointing up."
+  target_prompts:
+    - "A sign that says [CVPR] above a blue sign with arrow pointing up."
+
+- init_img: images_outputs/stop_arrow_2.png
+  source_prompt: "A [stop] sign above a blue sign with arrow pointing up."
+  target_prompts:
+    - "A sign that says [ICCV] above a blue sign with arrow pointing up."
+
+- init_img: images_outputs/stop_arrow_3.png
+  source_prompt: "A [stop] sign above a blue sign with arrow pointing up."
+  target_prompts:
+    - "A sign that says [ECCV] above a blue sign with arrow pointing up."
+
+- init_img: images_outputs/stop_arrow_4.png
+  source_prompt: "A [stop] sign above a blue sign with arrow pointing up."
+  target_prompts:
+    - "A sign that says [LOVE] above a blue sign with arrow pointing up."
+
+- init_img: images_outputs/stop_arrow_5.png
+  source_prompt: "A [stop] sign above a blue sign with arrow pointing up."
+  target_prompts:
+    - "A sign that says [HOME] above a blue sign with arrow pointing up."
+
+- init_img: images_outputs/stop_arrow_6.png
+  source_prompt: "A [stop] sign above a blue sign with arrow pointing up."
+  target_prompts:
+    - "A sign that says [BEER] above a blue sign with arrow pointing up."
+
+- init_img: images_outputs/stop_sticker_1.png
+  source_prompt: "A [STOP]! sticker with a red and yellow color scheme which is placed on a white background."
+  target_prompts:
+    - "A [CVPR]! sticker with a red and yellow color scheme which is placed on a white background."
+
+- init_img: images_outputs/stop_sticker_2.png
+  source_prompt: "A [STOP]! sticker with a red and yellow color scheme which is placed on a white background."
+  target_prompts:
+    - "A [ECCV]! sticker with a red and yellow color scheme which is placed on a white background."
+
+- init_img: images_outputs/stop_sticker_3.png
+  source_prompt: "A [STOP]! sticker with a red and yellow color scheme which is placed on a white background."
+  target_prompts:
+    - "A [ICCV]! sticker with a red and yellow color scheme which is placed on a white background."
+
+- init_img: images_outputs/this_must_be_the_place_1.png
+  source_prompt: "A large, colorful wall with a neon sign that reads \"[this] must be the place.\""
+  target_prompts:
+    - "A large, colorful wall with a neon sign that reads \"[home] must be the place.\""
+
+- init_img: images_outputs/this_must_be_the_place_2.png
+  source_prompt: "A large, colorful wall with a neon sign that reads \"[this] must be the place.\""
+  target_prompts:
+    - "A large, colorful wall with a neon sign that reads \"[cvpr] must be the place.\""
+
+- init_img: images_outputs/this_must_be_the_place_3.png
+  source_prompt: "A large, colorful wall with a neon sign that reads \"[this] must be the place.\""
+  target_prompts:
+    - "A large, colorful wall with a neon sign that reads \"[eccv] must be the place.\""
+
+- init_img: images_outputs/this_must_be_the_place_4.png
+  source_prompt: "A large, colorful wall with a neon sign that reads \"[this] must be the place.\""
+  target_prompts:
+    - "A large, colorful wall with a neon sign that reads \"[iccv] must be the place.\""
+
+- init_img: images_outputs/tiger_1.png
+  source_prompt: "A large [tiger] standing in a swamp. The [tiger] is positioned towards the left side of the scene, with its legs submerged in the water. The water is covered with green algae."
+  target_prompts:
+    - "A large [lion] standing in a swamp. The [lion] is positioned towards the left side of the scene, with its legs submerged in the water. The water is covered with green algae."
+
+- init_img: images_outputs/tiger_2.png
+  source_prompt: "A large [tiger] standing in a swamp. The [tiger] is positioned towards the left side of the scene, with its legs submerged in the water. The water is covered with green algae."
+  target_prompts:
+    - "A large [crochet tiger] standing in a swamp. The [crochet tiger] is positioned towards the left side of the scene, with its legs submerged in the water. The water is covered with green algae."
+
+- init_img: images_outputs/tiger_3.png
+  source_prompt: "A large [tiger] standing in a swamp. The [tiger] is positioned towards the left side of the scene, with its legs submerged in the water. The water is covered with green algae."
+  target_prompts:
+    - "A large [wolf] standing in a swamp. The [wolf] is positioned towards the left side of the scene, with its legs submerged in the water. The water is covered with green algae."
+
+- init_img: images_outputs/tree_reflect_1.png
+  source_prompt: "A lone [tree] standing in a field at night. The [tree] reflection can be seen in the water below it. The [tree] is surrounded by a serene and peaceful atmosphere, with the night sky serving as a beautiful backdrop."
+  target_prompts:
+    - "A lone [decorated christmas tree] standing in a field at night. The [christmas tree] reflection can be seen in the water below it. The [christmas tree] is surrounded by a serene and peaceful atmosphere, with the night sky serving as a beautiful backdrop."
+
+- init_img: images_outputs/tree_reflect_2.png
+  source_prompt: "A lone [tree] standing in a field at night. The [tree] reflection can be seen in the water below it. The [tree] is surrounded by a serene and peaceful atmosphere, with the night sky serving as a beautiful backdrop."
+  target_prompts:
+    - "A lone [cherry blossom tree] standing in a field at night. The [cherry blossom tree] reflection can be seen in the water below it. The [cherry blossom tree] is surrounded by a serene and peaceful atmosphere, with the night sky serving as a beautiful backdrop."
+
+- init_img: images_outputs/tree_reflect_3.png
+  source_prompt: "A lone [tree] standing in a field at night. The tree reflection can be seen in the water below it. The tree is surrounded by a serene and peaceful atmosphere, with the night sky serving as a beautiful backdrop."
+  target_prompts:
+    - "A lone tree standing in a field at night with a [tent] next to it. The tree and the tent reflections can be seen in the water below them.The tree and [tent] are surrounded by a serene and peaceful atmosphere, with the night sky serving as a beautiful backdrop."
+
+- init_img: images_outputs/wolf_silhouette_1.png
+  source_prompt: "A silhouette of a [wolf] standing on a rocky cliff, looking up at the moon. The [wolf] appears to be howling at the moon, creating a captivating scene."
+  target_prompts:
+    - "A silhouette of a [robot wolf] standing on a rocky cliff, looking up at the moon. The [robot wolf] appears to be howling at the moon, creating a captivating scene."
+
+- init_img: images_outputs/wolf_silhouette_2.png
+  source_prompt: "A [silhouette of a wolf] standing on a rocky cliff, looking up at the moon. The [wolf] appears to be howling at the moon, creating a captivating scene."
+  target_prompts:
+    - "A [Husky dog] standing on a rocky cliff. The [Husky dog] appears to be looking."
+
+- init_img: images_outputs/wolf_silhouette_3.png
+  source_prompt: "A silhouette of a [wolf] standing on a rocky cliff, looking up at the moon. The wolf appears to be [howling at the moon], creating a captivating scene."
+  target_prompts:
+    - "A silhouette of a wolf standing on a rocky cliff. The wolf appears to be [looking]."
+
+- init_img: images_outputs/yellow_bulldog_1.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [lion figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_2.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [cat figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_3.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [bear figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_4.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [deer figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_5.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [rabbit figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_6.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [wolf figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_7.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [cow figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_8.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [horse figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_9.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [unicorn figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_10.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [origami lion] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_11.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [origami cat] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_12.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [origami bear] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_13.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [origami deer] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_14.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [origami rabbit] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_15.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [origami wolf] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_16.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [origami cow] positioned in the center of the scene, and it appears to be a decorative piece."
+
+- init_img: images_outputs/yellow_bulldog_17.png
+  source_prompt: "A small, yellow, [shiny dog figurine] positioned in the center of the scene, and it appears to be a decorative piece."
+  target_prompts:
+    - "A small, yellow, [origami horse] positioned in the center of the scene, and it appears to be a decorative piece."
