@@ -40,7 +40,7 @@ The implementation uses the final 24 steps of a 28-step schedule. The source and
 
 ## Batch inference on FlowEdit-Bench
 
-The [FlowEdit-Bench directory](floweditbench/) includes the [281 annotated prompt pairs](floweditbench/edits.yaml) and their [input images](floweditbench/images_outputs/).
+The [FlowEdit-Bench directory](floweditbench/) includes the [281 annotated prompt pairs](floweditbench/edits.yaml) and their [input images](floweditbench/images/).
 
 ```bash
 python batch_infer.py \
