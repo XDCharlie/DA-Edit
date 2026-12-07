@@ -141,17 +141,17 @@
 - init_img: images_outputs/butterfly_1.png
   source_prompt: "A beautiful purple flower with a [white and black butterfly] perched on top of it. The butterfly is positioned towards the left side of the flower."
   target_prompts:
-    - "A beautiful purple flower with an [orange butterfly] perched on top of it. The butterfly is positioned towards the left side of the flower."
+    - "A beautiful purple flower with an [orange butterfly] perched on top of it. The butterfly is positioned towards the right side of the flower."
 
 - init_img: images_outputs/butterfly_2.png
   source_prompt: "A beautiful [purple flower] with a white and black butterfly perched on top of it. The butterfly is positioned towards the left side of the flower."
   target_prompts:
-    - "A beautiful [red flower] with a white and black butterfly perched on top of it. The butterfly is positioned towards the left side of the flower."
+    - "A beautiful [red flower] with a white and black butterfly perched on top of it. The butterfly is positioned towards the right side of the flower."
 
 - init_img: images_outputs/butterfly_3.png
   source_prompt: "A beautiful purple flower with a [white and black butterfly] perched on top of it. The [butterfly] is positioned towards the left side of the flower."
   target_prompts:
-    - "A beautiful purple flower with a [hummingbird] perched on top of it. The [hummingbird] is positioned towards the left side of the flower."
+    - "A beautiful purple flower with a [hummingbird] perched on top of it. The [hummingbird] is positioned towards the right side of the flower."
 
 - init_img: images_outputs/cake_1.png
   source_prompt: "A three-layer cake with white frosting, placed on a wooden table. The cake is adorned with a variety of [fruits]. The cake is presented on a white plate."

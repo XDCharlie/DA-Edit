@@ -40,16 +40,16 @@ The implementation uses the final 24 steps of a 28-step schedule. The source and
 
 ## Batch inference on FlowEdit-Bench
 
-The [release manifest](benchmarks/floweditbench/edits.yaml) contains all 281 annotated prompt pairs. Place the benchmark input images under `images_outputs/` inside your data directory. For example, with `--data-root /data/FlowEdit-Bench`, the first input is `/data/FlowEdit-Bench/images_outputs/bear_1.png`.
+The [FlowEdit-Bench directory](floweditbench/) includes the [281 annotated prompt pairs](floweditbench/edits.yaml) and their [input images](floweditbench/images_outputs/).
 
 ```bash
 python batch_infer.py \
-  --manifest benchmarks/floweditbench/edits.yaml \
-  --data-root /data/FlowEdit-Bench \
+  --manifest floweditbench/edits.yaml \
+  --data-root floweditbench \
   --output-dir results/floweditbench
 ```
 
-Run the command from the repository root and replace `/data/FlowEdit-Bench` with your data directory. The script loads FLUX.1-dev once and writes one PNG per benchmark edit, e.g., `results/floweditbench/cat_1.png`. Use `--model /path/to/FLUX.1-dev` for local weights. Existing output files with matching names are overwritten.
+Run the command from the repository root. The script loads FLUX.1-dev once and writes one PNG per benchmark edit, e.g., `results/floweditbench/cat_1.png`. Use `--model /path/to/FLUX.1-dev` for local weights. Existing output files with matching names are overwritten.
 
 ## Implementation
 
